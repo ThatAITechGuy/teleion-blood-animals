@@ -63,7 +63,25 @@ def polar_bear(s):
     s["styles"] = [coat("Ice", "#e6dcc4", "#f1e6cb", "#cdbf9f", "#a89a7e", "#fbf6e8", "#8f8470", "#efe6d0", "solid")]
 
 
-NEW = {"wolf": ("dog", wolf), "hare": ("squirrel", hare), "cheetah": ("cat", cheetah), "polarbear": ("bear", polar_bear)}
+def deer(s):
+    # NOT RELEASED: the feet still look like shoes and the mouth like a dog's. It needs real hooves first.
+    s.update(label="Roe deer", scientific="Capreolus capreolus", description="Thin legs, cloven hooves, large ears and a pale rump. A doe, so no antlers."); longer_legs(s, 0.2); slimmer(s, 0.84, 0.8); smaller_head(s, 0.88)
+    s["neck"]["origin"][1] += 0.17; s["neck"]["origin"][2] += 0.05; s["neck"]["rootWidth"] *= 0.78; s["neck"]["throatWidth"] *= 0.72
+    for part in s["face"][1:]: part["radii"][0] *= 0.78; part["radii"][1] *= 0.86
+    s["ears"].update(root=[0.115, 0.085, 0.03], tip=[0.26, 0.31, 0.06], rootWidth=0.088, tipWidth=0.022); s["eyes"].update(tint="#2b1a10", pupil=0.9, width=0.05)
+    s["tail"].update(length=0.13, rootWidth=0.04, tipWidth=0.02, fullness=0.02, tangent=[-0.9, -1.2, -1.3, -1.3], sweep=0.05, wave=0.02); s["pads"].update(digits=2, spread=0.036, width=0.05, length=0.15, radius=0.055, rear=0.035, claw=0.003)
+    for leg in ("fore", "hind"): s[leg][3][1] = s["pads"]["radius"] + 0.002   # the sole touches the ground
+    s["hair"].update(length=0.021, chest=0.026, cheek=0.014, tail=0.05, mask=0.25, bib=0.42, socks=0.1, back=0.3, crown=0.15)
+    s["styles"] = [coat("Summer", "#a8602f", "#c98549", "#7d4527", "#2b1d17", "#f0dfc4", "#b58463", "#f4ead8", "mantle"), coat("Winter", "#7b6a58", "#94816b", "#54483d", "#29211c", "#e9dfce", "#9a826c", "#f6f0e4", "solid")]
+
+
+def lynx(s):
+    s.update(label="Eurasian lynx", scientific="Lynx lynx", description="A short tail, thick cheek fur and very large paws."); longer_legs(s, 0.11); s["ears"].update(tip=[0.2, 0.345, 0.05], tipWidth=0.009)
+    s["tail"].update(length=0.3, rootWidth=0.055, tipWidth=0.045, fullness=0.02, tangent=[-0.3, -0.7, -0.9, -0.9], sweep=0.1, wave=0.06); s["pads"]["width"] *= 1.25; s["pads"]["radius"] *= 1.1; s["hair"].update(length=0.036, chest=0.062, cheek=0.085, tail=0.04, stripe=0.55, bib=0.75, socks=0, mask=0, crown=0.2, back=0.3); s["eyes"].update(tint="#b08a3c", pupil=0.35)
+    s["styles"] = [coat("Forest", "#b08a62", "#cba77c", "#7d6148", "#2a201a", "#f5ead6", "#9c7c62", "#1c1613", "spotted"), coat("Snow", "#cfc4b2", "#ddd2be", "#a3988a", "#4a4038", "#fbf6ea", "#a8937f", "#221c18", "spotted")]
+
+
+NEW = {"wolf": ("dog", wolf), "hare": ("squirrel", hare), "cheetah": ("cat", cheetah), "polarbear": ("bear", polar_bear), "lynx": ("cat", lynx)}
 if __name__ == "__main__":
     for key, (base, change) in NEW.items(): P[key] = copy.deepcopy(P[base]); change(P[key])
     save("profiles", P)

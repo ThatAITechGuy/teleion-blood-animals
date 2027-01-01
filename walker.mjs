@@ -1,7 +1,7 @@
 /** Drives an animal with the Blood walker (assets/animals.wasm). Works in a page and in Node. Metres, seconds, radians; faces -Z. */
 export const JOINTS = 29, OUT = JOINTS * 16 + 24, GAIT = ['walk', 'trot', 'gallop', 'fast gallop'];
 /** kind: 0 trot + transverse gallop, 1 canid, 2 cat, 3 half-bound, 4 bound, 5 pace, 6 only walks. shoulder: real height in metres. */
-export const SPECIES = { fox: { kind: 1, shoulder: 0.38 }, dog: { kind: 1, shoulder: 0.62 }, cat: { kind: 2, shoulder: 0.25 }, bear: { kind: 0, shoulder: 1.0, roll: 0.3, reach: 0.6 }, squirrel: { kind: 3, shoulder: 0.085 }, otter: { kind: 4, shoulder: 0.22 }, capybara: { kind: 0, shoulder: 0.55 }, wolf: { kind: 1, shoulder: 0.8 }, hare: { kind: 3, shoulder: 0.27 }, cheetah: { kind: 2, shoulder: 0.8 }, polarbear: { kind: 0, shoulder: 1.3, roll: 0.3, reach: 0.6 } };
+export const SPECIES = { fox: { kind: 1, shoulder: 0.38 }, dog: { kind: 1, shoulder: 0.62 }, cat: { kind: 2, shoulder: 0.25 }, bear: { kind: 0, shoulder: 1.0, roll: 0.3, reach: 0.6 }, squirrel: { kind: 3, shoulder: 0.085 }, otter: { kind: 4, shoulder: 0.22 }, capybara: { kind: 0, shoulder: 0.55 }, wolf: { kind: 1, shoulder: 0.8 }, hare: { kind: 3, shoulder: 0.27 }, cheetah: { kind: 2, shoulder: 0.8 }, polarbear: { kind: 0, shoulder: 1.3, roll: 0.3, reach: 0.6 }, lynx: { kind: 2, shoulder: 0.65 } };
 export async function loadWalker(source) { const { instance } = await WebAssembly.instantiate(source instanceof Response ? await source.arrayBuffer() : source, {}); instance.exports.__wasm_call_ctors?.(); return new Core(instance.exports); }
 class Core {
   constructor(e) { this.e = e; }

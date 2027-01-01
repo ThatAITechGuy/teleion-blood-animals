@@ -1,12 +1,14 @@
 # Teleion Blood Animals
 
-Eleven furred animals that walk, trot and gallop over rough ground in your browser. Each one moves its feet the way its own kind does, and a standing foot never slides.
+Twelve furred animals that walk, trot and gallop over rough ground in your browser. Each one moves its feet the way its own kind does, and a standing foot never slides.
 
 **[Walk one now](https://thataitechguy.github.io/teleion-blood-animals/)**
 
+![A lynx walking and running](images/lynx.jpg)
+
 ![Cheetah, wolf, fox, hare, squirrel, otter, dog, cat and capybara on uneven ground](images/animals.jpg)
 
-Fox, shepherd dog, cat, brown bear, squirrel, otter, capybara, and new here: **wolf, hare, cheetah and polar bear**. Switch between fur, skin, muscle and bone.
+Fox, shepherd dog, cat, brown bear, squirrel, otter, capybara, and new here: **wolf, hare, cheetah, polar bear and lynx**. Switch between fur, skin, muscle and bone.
 
 ## Use it
 
@@ -38,7 +40,7 @@ The walker comes from [Bones](https://github.com/spacemandev-git/bones-games-eng
 
 - Horses are the textbook case of the transverse gallop and cheetahs of the rotary gallop. Canids mostly use transverse at slow speed and rotary at high speed ([Biancardi and Minetti, 2012](https://doi.org/10.1242/jeb.073031)).
 - Fast elephants keep a walking footfall ([Hutchinson and others, 2003](https://spot.colorado.edu/~kram/elephants.pdf)). That is the "only walks" setting. There is no elephant body yet.
-- **Our estimates:** the gallops of the domestic cat, bears and capybara, the bounds of the squirrel and otter, the pace setting, the speeds at which gaits change, and the proportions of the four new species. Please send corrections.
+- **Our estimates:** the gallops of the domestic cat, lynx, bears and capybara, the bounds of the squirrel and otter, the pace setting, the speeds at which gaits change, and the proportions of the five new species. Please send corrections.
 
 ## Make another animal
 

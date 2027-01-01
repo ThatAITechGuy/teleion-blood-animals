@@ -158,7 +158,8 @@
    "wolf": 0.94,
    "hare": 0.87,
    "cheetah": 0.97,
-   "polarbear": 0.71
+   "polarbear": 0.71,
+   "lynx": 0.97
   }
  },
  "compliance": {
@@ -198,7 +199,8 @@
    "wolf": 0.93,
    "hare": 1.12,
    "cheetah": 1.04,
-   "polarbear": 0.83
+   "polarbear": 0.83,
+   "lynx": 1.04
   }
  },
  "equilibrium": {
@@ -318,6 +320,15 @@
     7,
     2,
     18
+   ],
+   "lynx": [
+    11,
+    3,
+    46,
+    11,
+    8,
+    2,
+    19
    ]
   }
  },

@@ -575,6 +575,24 @@
      -0.176,
      0.021
     ]
+   },
+   "lynx": {
+    "noseWidth": 1.032,
+    "noseHeight": 0.894,
+    "noseRelief": 0.92,
+    "noseLevel": -0.041,
+    "corners": 1.167,
+    "lid": 0.454,
+    "iris": 1.155,
+    "tear": 0.102,
+    "shy": 0.032,
+    "aperture": 0.932,
+    "field": [
+     0.069,
+     0.217,
+     -0.127,
+     0.081
+    ]
    }
   },
   "lip": {
