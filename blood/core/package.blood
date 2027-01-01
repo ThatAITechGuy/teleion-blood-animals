@@ -1,0 +1,8 @@
+/// Animals for the browser: our skeletons, Bones' live walker, and ground of your own.
+Package {
+    name: "animals"
+    src: "."
+    caps: [.Scheduler]
+    ffi: Ffi { symbols: ["animal_*"] }
+    deps: [Dep { name: "anim", caps: [.Scheduler] }, Dep { name: "math", source: .Blood }]
+}

@@ -1,0 +1,8 @@
+{
+  "clip":"lever","measurement":"lever-track.json",
+  "detection":{"offsets":[11,15,20],"first":10,"lengths":[39,48,55,65],
+     "width":3,"steps":101,"arc":0.82,"weights":[0.0,0.33,0.66],
+     "penalties":[0.03,0.15,0.35],"temperatures":[0.03,0.07],
+     "start":0.22,"full":0.54,"coefficients":[1,4,1],"minimum":6,"digits":6},
+  "rear":{"mode":"rotation","gain":0.91,"turn":0.47,"blend":0.97}
+}

@@ -1,0 +1,107 @@
+{
+  "trajectory": {
+    "root": "b_Hips",
+    "chest": "b_Spine3",
+    "head": "b_Head",
+    "paws": [
+      "b__LeftFinger",
+      "b_RightFinger",
+      "b_LeftToe",
+      "b_RightToe"
+    ],
+    "labels": [
+      "front left",
+      "front right",
+      "back left",
+      "back right"
+    ],
+    "up": 1,
+    "rate": 30,
+    "history": 6,
+    "horizon": 3,
+    "penalty": 5.0,
+    "contact_height": 0.09,
+    "velocity_gate": 1.6,
+    "filter_width": 3,
+    "min_speed": 0.55,
+    "walk_gain": 0.57,
+    "max_speed": 3.8,
+    "stride_limit": 0.34,
+    "max_lift": 0.19,
+    "window_seconds": 4,
+    "rate_tolerance": 0.001,
+    "min_axis": 0.01,
+    "reference_length": 42,
+    "walk_file": "dog_quad_walk_001.bvh",
+    "run_file": "dog_quad_run_001.bvh",
+    "target_motion": [
+      1.75,
+      4.6
+    ],
+    "bad_contact": 0.06,
+    "leg_rest": [
+      0.2,
+      -0.14
+    ],
+    "pitch_gain": 0.26,
+    "bob_gain": 0.22,
+    "bob_limit": 0.036,
+    "angle_limit": 0.1,
+    "override_max": 0.12
+  },
+  "observation": {
+    "target": "fox",
+    "classes": [
+      "standing",
+      "walking",
+      "trotting_or_running"
+    ],
+    "label_map": {
+      "standing_head_up": 0,
+      "standing_head_down": 0,
+      "walking": 1,
+      "trotting_or_running": 2,
+      "unknown": -1
+    },
+    "reduction": 2,
+    "resolution": 64,
+    "margin": 0.1,
+    "lower_quantile": 0.2,
+    "upper_quantile": 0.8,
+    "pixel_limit": 255,
+    "surface_cutoff": 0.018,
+    "flow_scale": 0.5,
+    "levels": 2,
+    "window": 13,
+    "iterations": 3,
+    "polynomial": 5,
+    "sigma": 1.1,
+    "parallelism": 1,
+    "radius": 6,
+    "temporal": [
+      3,
+      6,
+      12
+    ],
+    "laplace": 1.0,
+    "smooth": 5,
+    "penalties": [
+      0.01,
+      0.1,
+      1
+    ],
+    "tree_depth": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "trees": 96,
+    "seed": 4099,
+    "min_samples": 20,
+    "baseline_speeds": [
+      0.18,
+      1.05
+    ]
+  }
+}

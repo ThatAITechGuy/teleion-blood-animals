@@ -1,0 +1,22 @@
+{
+  "take":"stripe","fps":30,"width":1920,"height":1080,"repeats":4,
+  "surface":"fur","overlay":"chain","interval":20,"digits":2,
+  "ink":["#ffbd87","#76e4bf","#fffaf1"],"paper":"#0b1c19","secondary":"#adc6ba",
+  "grid":"#2d4740","tint":"#19312a","radius":20,"minRange":0.00001,"ticks":4,
+  "reel":{"take":"posture","clip":"lever","chapters":[
+    {"frame":646,"axis":"back","lens":"full","view":"fur","overlay":"both"},
+    {"frame":676,"axis":"muzzle","lens":"follow","view":"fur","overlay":"both"},
+    {"frame":708,"axis":"frontAngle","lens":"follow","view":"muscle","overlay":"chain"},
+    {"frame":741,"axis":"muzzle","lens":"full","view":"fur","overlay":"both"},
+    {"frame":769,"axis":"rearAngle","lens":"follow","view":"fur","overlay":"both"}
+  ]},
+  "snow":{"take":"walk","clip":"sighted","chapters":[
+    {"frame":2,"axis":"trailFore","lens":"full","view":"fur","overlay":"both"},
+    {"frame":25,"axis":"trailHind","lens":"follow","view":"muscle","overlay":"chain"},
+    {"frame":46,"axis":"dorsal","lens":"full","view":"fur","overlay":"both"},
+    {"frame":73,"axis":"headSlope","lens":"follow","view":"fur","overlay":"both"},
+    {"frame":99,"axis":"trailFore","lens":"follow","view":"skin","overlay":"chain"},
+    {"frame":129,"axis":"brushOuter","lens":"full","view":"fur","overlay":"both"}
+  ]},
+  "color":{"top":"#18352b","bottom":"#091814"}
+}

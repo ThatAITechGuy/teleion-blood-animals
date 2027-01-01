@@ -1,0 +1,17 @@
+CC0 Scanned Woodland PBR Texture Attribution
+=============================================
+
+All photographic PBR texture maps in this directory are derived from CC0 1.0
+Universal (Public Domain Dedication) scanned surface assets published by
+Poly Haven (https://polyhaven.com/textures):
+
+- forest_ground_diff.jpg, forest_ground_nor.jpg, forest_ground_rough.jpg
+  Source: Poly Haven "Forest Ground 04" (forest_ground_04) — CC0 1.0
+- mossy_rock_diff.jpg, mossy_rock_nor.jpg, mossy_rock_rough.jpg
+  Source: Poly Haven "Mossy Rock" (mossy_rock) — CC0 1.0
+- bark_willow_diff.jpg, bark_willow_nor.jpg
+  Source: Poly Haven "Bark Willow" (bark_willow) — CC0 1.0
+
+Resampled to 768x768 progressive JPEG for fast offline-capable WebGL2 rendering
+while retaining scanned micro-albedo, OpenGL tangent-space normals, and
+physical roughness variation.

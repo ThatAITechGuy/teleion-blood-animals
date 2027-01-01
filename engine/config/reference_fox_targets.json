@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "species": "fox",
+  "source_description": "Extracted photometric, CIELAB, and 2D FFT natural-spectrum target profile from high-resolution dawn Pacific Northwest woodland red fox (Vulpes vulpes) reference photography.",
+  "reference_dimensions": [1344, 756],
+  "optical_targets": {
+    "full_frame": {
+      "mean_srgb": [0.3591, 0.3397, 0.2496],
+      "mean_lab": [36.06, -1.72, 13.87],
+      "std_lab": [18.51, 6.42, 10.11],
+      "p10_p90_L": [12.05, 61.54],
+      "photoreal_score": 99.43,
+      "verdict": "PASS_ULTRAREAL",
+      "beta": 2.448,
+      "mean_laplacian": 0.06447,
+      "dynamic_range_span": 0.7424,
+      "highlight_mean_sat": 0.1958
+    },
+    "fox_body": {
+      "mean_srgb": [0.4186, 0.3702, 0.2797],
+      "mean_lab": [40.11, 1.53, 15.07],
+      "std_lab": [18.02, 7.30, 10.00],
+      "p10_p90_L": [16.36, 64.60],
+      "photoreal_score": 98.59,
+      "beta": 2.272,
+      "mean_laplacian": 0.08015,
+      "dynamic_range_span": 0.7460,
+      "highlight_mean_sat": 0.2020
+    },
+    "russet_coat": {
+      "mean_srgb": [0.4873, 0.3405, 0.2084],
+      "mean_lab": [39.84, 11.66, 25.49],
+      "std_lab": [13.55, 3.44, 6.17],
+      "p10_p90_L": [22.49, 58.19],
+      "photoreal_score": 93.85,
+      "beta": 1.924,
+      "mean_laplacian": 0.09851,
+      "dynamic_range_span": 0.5693,
+      "highlight_mean_sat": 0.2772
+    },
+    "fox_face": {
+      "mean_srgb": [0.5561, 0.4631, 0.3608],
+      "mean_lab": [50.79, 5.68, 17.81],
+      "std_lab": [17.90, 6.09, 10.67],
+      "p10_p90_L": [28.66, 74.19],
+      "photoreal_score": 98.69,
+      "beta": 2.669,
+      "mean_laplacian": 0.09149,
+      "dynamic_range_span": 0.8135,
+      "highlight_mean_sat": 0.2678
+    },
+    "fox_eye_patch": {
+      "mean_srgb": [0.5512, 0.4129, 0.2967],
+      "mean_lab": [46.76, 10.23, 21.86],
+      "std_lab": [18.03, 3.67, 7.84],
+      "p10_p90_L": [19.87, 67.17],
+      "beta": 1.778,
+      "mean_laplacian": 0.11756,
+      "dynamic_range_span": 0.6669
+    },
+    "fox_nose_patch": {
+      "mean_srgb": [0.4787, 0.4356, 0.3904],
+      "mean_lab": [46.67, 2.49, 7.85],
+      "std_lab": [22.33, 3.16, 8.95],
+      "p10_p90_L": [16.08, 76.53],
+      "beta": 3.187,
+      "mean_laplacian": 0.10701,
+      "dynamic_range_span": 0.9012
+    },
+    "woodland_ground": {
+      "mean_srgb": [0.2397, 0.2332, 0.1842],
+      "mean_lab": [24.40, -1.35, 7.57],
+      "std_lab": [15.89, 3.60, 9.61],
+      "p10_p90_L": [5.12, 45.62],
+      "photoreal_score": 97.66,
+      "beta": 1.908,
+      "mean_laplacian": 0.12801,
+      "dynamic_range_span": 0.6670
+    }
+  },
+  "setpoint_tolerances": {
+    "target_portrait_photoreal_score": 92.0,
+    "target_motion_photoreal_score": 92.0,
+    "target_beta_band": [1.8, 2.75],
+    "max_lowpoly_facet_risk": 0.15,
+    "max_synthetic_fractal_risk": 0.05,
+    "max_ringing_ratio": 14.0,
+    "target_shadow_floor_p01": [0.02, 0.11],
+    "target_coat_lab_delta_e": 18.0
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "behavior_states": [
+    "idle",
+    "stroll",
+    "trot",
+    "gallop",
+    "freeze",
+    "flee",
+    "look_back",
+    "jump_push",
+    "jump_arc",
+    "jump_land",
+    "reach",
+    "rest_enter",
+    "rest_hold",
+    "rest_wake"
+  ],
+  "behavior_transitions": {
+    "idle": [
+      "stroll",
+      "trot",
+      "gallop",
+      "freeze",
+      "reach",
+      "rest_enter",
+      "jump_push"
+    ],
+    "stroll": [
+      "idle",
+      "trot",
+      "gallop",
+      "freeze",
+      "reach",
+      "rest_enter",
+      "jump_push"
+    ],
+    "trot": [
+      "stroll",
+      "gallop",
+      "idle",
+      "freeze",
+      "jump_push"
+    ],
+    "gallop": [
+      "trot",
+      "stroll",
+      "idle",
+      "freeze",
+      "jump_push"
+    ],
+    "freeze": [
+      "flee",
+      "idle",
+      "stroll"
+    ],
+    "flee": [
+      "look_back",
+      "gallop",
+      "trot",
+      "jump_push"
+    ],
+    "look_back": [
+      "idle",
+      "stroll",
+      "freeze"
+    ],
+    "jump_push": [
+      "jump_arc"
+    ],
+    "jump_arc": [
+      "jump_land"
+    ],
+    "jump_land": [
+      "idle",
+      "stroll",
+      "trot",
+      "gallop",
+      "flee"
+    ],
+    "reach": [
+      "idle",
+      "stroll",
+      "rest_enter"
+    ],
+    "rest_enter": [
+      "rest_hold",
+      "rest_wake"
+    ],
+    "rest_hold": [
+      "rest_wake"
+    ],
+    "rest_wake": [
+      "idle",
+      "stroll"
+    ]
+  },
+  "expansion_policy": {
+    "saturation_margin_fraction": 0.05,
+    "growth_factor": 1.35
+  },
+  "ledger_states": [
+    "represented",
+    "applicable",
+    "proposed",
+    "dispatched",
+    "evaluated",
+    "verified",
+    "promoted"
+  ],
+  "ledger_transitions": {
+    "represented": [
+      "applicable"
+    ],
+    "applicable": [
+      "proposed"
+    ],
+    "proposed": [
+      "dispatched"
+    ],
+    "dispatched": [
+      "evaluated"
+    ],
+    "evaluated": [
+      "verified",
+      "proposed"
+    ],
+    "verified": [
+      "promoted",
+      "proposed"
+    ],
+    "promoted": []
+  },
+  "schema_id": "fieldwork.axes.v4",
+  "generation": 1,
+  "axes": {},
+  "constraints": [
+    {
+      "id": "tissue.pinMin<tissue.pinMax",
+      "lhs": "material.tissue.pinMin",
+      "rhs": "material.tissue.pinMax",
+      "op": "<"
+    },
+    {
+      "id": "tissue.fatMin<tissue.fatMax",
+      "lhs": "material.tissue.fatMin",
+      "rhs": "material.tissue.fatMax",
+      "op": "<"
+    },
+    {
+      "id": "mesh.extremityPasses<mesh.smoothPasses",
+      "lhs": "material.mesh.extremityPasses",
+      "rhs": "material.mesh.smoothPasses",
+      "op": "<"
+    },
+    {
+      "id": "tissue.shorten<tissue.stretch",
+      "lhs": "material.tissue.shorten",
+      "rhs": "material.tissue.stretch",
+      "op": "<"
+    }
+  ],
+  "bounds": {
+    "trail.pawTrack.longest": [3,20,"frames"],
+    "trail.pawTrack.phase": [0.05,0.35,"cycle fraction"],
+    "trail.pawTrack.votes": [2,4,"distinct swings"],
+    "trail.pawTrack.motion.acceleration": [1.0,1.5,"ratio to the fitted arc"],
+    "trail.pawTrack.motion.cap": [0.0,0.36,"rig length"],
+    "trail.pawTrack.motion.edge": [0.05,0.5,"cycle fraction"],
+    "trail.pawTrack.motion.overshoot": [0.0,0.05,"rig length"],
+    "material.mesh.pitch": [
+      0.009,
+      0.024,
+      "units"
+    ],
+    "material.mesh.budget": [
+      12000,
+      85000,
+      "triangles"
+    ],
+    "material.mesh.smoothPasses": [
+      3,
+      55,
+      "iterations"
+    ],
+    "material.mesh.extremityPasses": [
+      0,
+      12,
+      "iterations"
+    ],
+    "material.mesh.influences": [
+      4,
+      12,
+      "influences"
+    ],
+    "material.tissue.pinMax": [
+      0.7,
+      1.0,
+      "fraction"
+    ],
+    "material.tissue.pinMin": [
+      0.0,
+      0.9,
+      "fraction"
+    ],
+    "material.tissue.passes": [
+      1,
+      14,
+      "passes"
+    ],
+    "material.tissue.orientationPasses": [
+      0,
+      9,
+      "passes"
+    ],
+    "material.tissue.pressure": [
+      0.0,
+      0.65,
+      "fraction"
+    ],
+    "material.tissue.volume": [
+      0.0,
+      1.0,
+      "fraction"
+    ],
+    "material.tissue.slipLimit": [
+      0.001,
+      0.05,
+      "units"
+    ],
+    "material.tissue.stretch": [
+      1.05,
+      2.2,
+      "ratio"
+    ],
+    "material.tissue.shorten": [
+      0.25,
+      0.95,
+      "ratio"
+    ],
+    "processing.observation.resolution": [
+      32,
+      256,
+      "analysis pixels"
+    ],
+    "processing.observation.smooth": [
+      1,
+      61,
+      "frames"
+    ],
+    "processing.trajectory.penalty": [
+      0.01,
+      100.0,
+      "ridge penalty"
+    ],
+    "processing.trajectory.history": [
+      2,
+      48,
+      "samples"
+    ]
+  }
+}

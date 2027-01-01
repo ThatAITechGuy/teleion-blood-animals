@@ -1,0 +1,29 @@
+{
+ "clock": {"fps":60,"maxStep":4,"duration":8,"preRoll":0.35,"seed":19417,"maxElapsed":0.19,"memory":0.63},
+ "flow":{"walkDuty":0.651,"trotDuty":0.487,"fastDuty":0.382,"trotStep":1.34,"gallopStep":1.69,
+   "slope":0.18,"runRate":1.27,"turnRate":0.23,"lookDelay":0.148,"baseAngle":0.032,
+   "canterPhase":[0.56,0.727,0.036,0.2],"footTilt":0.48,"restWidth":0.032,"transferGain":0.54,
+   "scapula":0.234,"pelvis":0.119,"cervicalLead":0.48,"stanceWidth":0.74,
+   "strideLimit":0.47,"signalGain":0.44,"swingLimit":0.285,"foreShift":0.021,
+   "crouch":0.41,"restTuck":0.148,"lateral":0.017,"sway":0.011,"maxLean":0.055,
+   "bodyPulse":0.0033,"breathHz":0.413,"safety":0.006,"hinge":0.065,"toeRoom":0.078,
+   "lowArc":0.154,"tailClearance":0.024,"neckPress":0.053,"tailLag":0.395,"smoothing":0.158,
+   "arcPeriod":3.84,"jumpStart":0.841,"jumpLength":0.652,"jumpHeight":0.428,"jumpRecovery":0.51,
+   "sniffPeriod":5.635,"sniffLower":0.68,"lookPeriod":6.32,"eyeLeads":0.26,"glanceTime":0.317,
+   "scan":[[0,0],[0.07,0.136],[0.132,0.81],[0.297,0.81],[0.347,0.43],[0.411,0.566],[0.484,0.566],[0.569,0.037],[0.645,-0.702],[0.797,-0.752],[0.851,-0.323],[0.94,0],[1,0]]
+ },
+ "joints":{"boneEnd":1.155,"bandAnchor":0.292,"ligamentRadius":0.011,"brace":0.172,
+   "bundleBudget":[1152,864,1350,364],"segments":[12,8],"ribs":9,"ribSteps":8,"ribSweep":0.066,
+   "upperScale":0.69,"soleContact":0.12,"spinalFlex":0.031,"softTissue":[1,0.517,0.192,0.063],
+   "bone":"#edddbf","marrow":"#ffe8b9","ligament":"#3ac9c1","stress":"#ffc074","muscle":"#b73437","deep":"#7e2836","fat":"#dfa243","skin":"#d59577","pins":["#14677e","#ffcf74"]},
+ "studies":[
+   {"id":"walk","name":"Walk","detail":"Four beats with overlapping support."},
+   {"id":"trot","name":"Trot","detail":"Opposite feet carry the load together."},
+   {"id":"run","name":"Run","detail":"Four staggered footfalls and a flight phase."},
+   {"id":"look","name":"Look around","detail":"The eyes shift first, then the head and neck turn."},
+   {"id":"sniff","name":"Sniff","detail":"The muzzle lowers and the nostrils and whiskers move."},
+   {"id":"slope","name":"Uphill","detail":"The feet meet an incline and the shoulder line adjusts."},
+   {"id":"jump","name":"Pounce","detail":"A crouch, an arc and a soft landing."},
+   {"id":"rest","name":"Settle","detail":"The limbs fold as the chest lowers."}
+ ]
+}

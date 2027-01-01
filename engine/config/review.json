@@ -1,0 +1,23 @@
+{
+  "source":["package.json","src/*.mjs","tools/*.mjs","tools/*.py","tools/frames.html","native/*","config/*.json","studies/*.json","studies/*.py","studies/marks/*.csv","stories/*.json","assets/*.json","assets/*.mesh","assets/*.bin","assets/*.wasm","vendor/*.js","tests/*.mjs","tests/*.py","*.html","*.css","examples/*"],
+  "checks":{
+    "motion":["tools/audit.mjs"],
+    "tissue":["tools/audit-tissue.mjs"],
+    "runtime":["tools/audit-runtime.mjs"],
+    "clock":["tools/audit-clock.mjs"],
+    "visage":["tools/audit-face.mjs","--refined"],
+    "mouth":["tools/audit-face.mjs"],
+    "eyes":["tools/audit-eyes.mjs","{\"steps\":4}"],
+    "registration":["tools/audit-angles.mjs"],
+    "portrait":["tools/audit-portrait.mjs","{\"steps\":4}"],
+    "framing":["tools/audit-framing.mjs"],
+    "props":["tools/audit-object.mjs","stories/a-small-return.json","{\"fps\":120}"],
+    "story":["tools/audit-story.mjs","stories/a-small-return.json","{\"fps\":30,\"detail\":1}"],
+    "replay":["tools/audit-replay.mjs","--dense"],
+    "projection":["tools/audit-projection.mjs"],
+    "snow":["tools/audit-trail.mjs"],
+    "passage":["tools/audit-passage.mjs","sighted","{\"steps\":2,\"proximal\":true,\"detail\":true,\"within\":true,\"sections\":true}"],
+    "seek":["tools/audit-passage.mjs","sighted","{\"staticPose\":true,\"proximal\":true,\"within\":true,\"sections\":true}"],
+    "layers":["tools/audit-layers.mjs","sighted","{\"steps\":2}"]
+  }
+}

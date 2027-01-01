@@ -1,0 +1,11 @@
+{
+  "crop":{"width":352,"height":197,"left":190,"top":25,"dark":75,"contrast":52,"blur":5,"sigma":1.1},
+  "matching":{"horizontal":67,"vertical":35,"spread":4.5,"radius":[28,36,44,51],
+    "turn":[0,0.5,1],"penalty":[0.01,0.026,0.045,0.07],"temperature":[0.012,0.027,0.055],
+    "epsilon":0.0004,"iterations":22,"maxTurn":0.58,"blur":3,"minSigma":0.11,"maxDrift":85,
+    "maxMotion":14,"scoreFloor":0.67,"scoreFull":0.91,"angleUnit":15,"distanceUnit":8,
+    "window":0.303,"minimum":6,"digits":6,"result":"patches.json"},
+  "driver":{"leg":0,"gate":0.17,"gap":0.023,"angle":0.88,"position":0.9,"height":0.84,
+    "maxAngle":0.58,"maxZ":0.184,"maxY":0.105,"smooth":[1,4,1],"reach":0.043,
+    "baseline":"traced","clip":"image"}
+}

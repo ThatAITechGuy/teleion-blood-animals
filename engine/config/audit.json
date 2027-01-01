@@ -1,0 +1,17 @@
+{
+ "sampling":{"profile":"fox","skinLimit":0.0015,"duration":1.4,"start":0.17,"skip":0.4,"mode":"trot","fields":["skin","inertia","glide"],
+ "reference":120,"common":30,"variants":[["regular",60,[0]],["playback",30,[0]],["subframe",90,[0]],["shutter",30,[-0.136666666667,0,0.136666666667]]]},
+ "face":{"clock":1.27,"duration":4.65,"samples":17,"epsilon":0.00002,
+   "limit":0.95,"relief":2,"threshold":0.005,"modes":["sniff","look","walk","run"]},
+ "tissue":{"modes":["sniff","look","walk","run","rest","slope","trot","jump"],"steps":12,"duration":4.65},
+ "runtime":{"resolution":"compact","steps":66,"reset":35,"rate":53,"warm":12,
+    "sequence":[["trot",44],["run",11],["slope",11]],
+    "fields":["goal","norm","rotation","bands","mass","glide","inertia","inner","fat","skin","envelope"]},
+ "kinematic": {"samples": 480, "chainTolerance": 1e-8, "lengthTolerance": 1e-6},
+ "contact": {"samples": 84, "cycles": 2, "tolerance": 0.001, "floor": 0.00001, "plateau": [0.224,0.676], "anchor": 0.96, "snap": 0.01, "healthy": 0.00001},
+ "surface": {"samples": 12, "joint": "hind", "lowTail": 0.005, "highTail": 0.995, "rope": 0.79, "worst": 3.5, "median": 0.5},
+ "browser":{"width":1366,"height":800,"mobile":[390,844],"rate":0.39,"frames":7,"probe":[132,72],"level":9,"contrast":33,"changed":0.005,"minimumDelta":0.033,"timeout":100000,"scene":5,
+            "portrait":{"open":511,"shut":522,"one":2237,"passes":["down","guards","undercoat","vibrissae"],"rows":103,"missing":9}},
+ "story":{"fps":24,"detail":3,"turnRate":78,"jump":0.55,"margin":0.08,"raise":0.92,"gripLow":0.76,"gripHigh":1.24,"precision":0.00000001,"maxRows":18},
+ "replay": {"repeats": 2, "fps": 60, "start": 0.286, "check": 0.706, "stationary": 0.111, "maxSlip":0.10}
+}

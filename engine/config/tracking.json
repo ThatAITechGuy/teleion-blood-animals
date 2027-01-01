@@ -1,0 +1,24 @@
+{
+  "fitOptions": {
+    "advance":[0,0.012,0.024,0.031,0.041,0.052],
+    "entry":[0.112,0.145,0.17,0.19,0.212,0.232,0.255,0.28],
+    "samples":180, "rate":360, "toePenalty":2, "toeLimit":13,
+    "carpusPenalty":1.5, "carpusLimit":8, "changeWeight":0.7, "reachWeight":80
+  },
+  "marks": {
+    "fox": {
+      "source": "https://www.youtube.com/watch?v=1kmIyU5S9kw&t=21s",
+      "creator": "Dave Taylor Wildlife",
+      "title": "Fox Trot",
+      "sha256": "18aea1f052f3c21e18c2d25fd16ecf49efff360b6363ec26914193d565602303",
+      "width": 640, "height": 360, "fps": 29.97,
+      "camera": "side", "heading": -1, "action": "trot", "leg": 0,
+      "fit": [646, 677], "review": [678, 709], "check": [710, 740],
+      "swingCenter": 659, "cycle": 32,
+      "regularizer": 0.60, "withersHeight": 1.074, "withers": [0,1.074,-0.45], "driver":"neck1",
+      "headHarmonics": 2, "headPenalty":0.7, "dropGain": 0.84, "neckShare": 0.38, "maxPitch": 0.29, "idleDip": -0.079, "sampleCount": 48,
+      "advance": 0.052, "enter": 0.17, "leave": 0.782, "clearance": 0.034,
+      "floorPower": 1.4, "maxRotation": 1.754, "angleGain": 0.94, "liftGain": 0.78
+    }
+  }
+}

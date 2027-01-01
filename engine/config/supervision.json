@@ -1,0 +1,48 @@
+{
+  "fetch": {
+    "timeout": 65,
+    "chunk": 1048576,
+    "metadataLimit": 16777216,
+    "reserve": 1073741824,
+    "trajectory": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/",
+    "observation": "https://huggingface.co/datasets/amathislab/Prompting-MammAlps/resolve/"
+  },
+  "audit": {
+    "timeout": 1800,
+    "minTestRecordings": 2,
+    "minValidationRecordings": 2,
+    "minTrainGroups": 2,
+    "tolerance": 1e-09,
+    "newAccuracyFloor": 0,
+    "newF1Floor": 0,
+    "newErrorFloor": 0,
+    "recordDigits": 8,
+    "kinds": [
+      "trajectory",
+      "observation"
+    ],
+    "artifacts": [
+      "config/*.json",
+      "studies/*.py",
+      "studies/*.json",
+      "studies/marks/*.csv",
+      "tools/measure*.mjs",
+      "tools/fit-*.mjs",
+      "src/*.mjs",
+      "tools/audit-replay.mjs",
+      "tools/local.mjs",
+      "tools/audit-story.mjs",
+      "tools/grid.py",
+      "tools/settings.py",
+      "assets/surface.wasm",
+      "assets/forms.bin",
+      "assets/*.mesh",
+      "vendor/*.js"
+    ]
+  },
+  "registry": {
+    "folder": "checkpoints",
+    "history": "decisions",
+    "regime": "tracked activity and short-term pose prediction"
+  }
+}

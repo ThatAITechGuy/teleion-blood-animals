@@ -1,0 +1,52 @@
+{
+  "source":"Authored motion for the existing river otter. Positions use rig units, angles use radians and phases use cycles. No tracked swim data.",
+  "reference":"Fish (1994), https://doi.org/10.2307/1382481. Qualitative modes only.",
+  "profile":"otter",
+  "waterline":0.57,
+  "rateHz":1.09,
+  "sidePhase":0.5,
+  "trunk":{
+    "pitch":[0.034,-0.016],"heave":-0.012,"bounce":0.006,"pulse":0.004,
+    "rock":0.012,"yaw":0.022,"roll":0.037,"sway":0.012,"arch":0.009,
+    "activity":[0.055,0.52],"phaseLead":0.56,
+    "neck":[0.103,-0.195],"nod":0.014,"skull":[0.042,-0.1],"lift":0.009,
+    "look":0.32,"earFold":-0.093,
+    "diveBend":0.058,"divePitch":0.059,"diveSway":0.21
+  },
+  "tail":{
+    "basePitch":[-0.106,-0.026],"tipPitch":0.048,
+    "vertical":[0.044,0.24],"lateral":[0.032,0.16],
+    "cycles":0.72,"phase":0.19,"rootGain":0.24,"diveGain":1.94,"diveSway":0.23
+  },
+  "channels":["outward","downward","caudal","lever","pitch"],
+  "fore":{
+    "offset":0,"diveEffort":0.05,"twist":0.41,"blade":0.13,"feather":0.64,"fan":0.17,
+    "curl":-0.19,"scapula":0.1,"warp":0.17,
+    "glide":[0.099,0.118,0.19,1.13,-2.58],
+    "stroke":[
+      [0.126,0.151,-0.139,-0.32,-0.72],
+      [0.175,0.165,-0.093,0.05,-1.06],
+      [0.195,0.17,0.026,0.35,-1.48],
+      [0.169,0.162,0.15,0.74,-1.9],
+      [0.118,0.139,0.212,1.02,-2.33],
+      [0.1,0.102,0.162,1.14,-2.49],
+      [0.106,0.094,0.03,0.89,-2.01],
+      [0.115,0.113,-0.083,0.44,-1.28]
+    ]
+  },
+  "hind":{
+    "offset":0.41,"diveEffort":1,"twist":0.27,"blade":0.16,"feather":0.48,"fan":0.21,
+    "curl":-0.12,"scapula":0.029,"warp":0.11,
+    "glide":[0.072,0.109,0.38,1.27,-2.88],
+    "stroke":[
+      [0.169,0.107,0.078,0.45,-1.69],
+      [0.188,0.119,0.137,0.66,-1.84],
+      [0.168,0.151,0.246,0.92,-2.08],
+      [0.13,0.139,0.339,1.08,-2.37],
+      [0.091,0.104,0.397,1.32,-2.74],
+      [0.077,0.086,0.352,1.46,-2.93],
+      [0.106,0.079,0.242,1.24,-2.73],
+      [0.14,0.089,0.135,0.91,-2.21]
+    ]
+  }
+}

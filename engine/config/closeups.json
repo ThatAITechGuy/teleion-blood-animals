@@ -1,0 +1,29 @@
+{
+  "id":"between-glances",
+  "title":["Between","Glances"],
+  "byline":"FIELDWORK    /    RED FOX",
+  "profile":"fox",
+  "rays":"face",
+  "shots":[
+    {"id":"the-turn","takes":["turn"],"scale":4,"angle":"match","light":"autumn","zoom":[0.742,0.806],
+     "title":true,"proof":[509,522,535]},
+    {"id":"one-blink","takes":["turn"],"scale":4,"angle":"eye","light":"mist","zoom":[0.96,1.14],
+     "caption":"Head turn","proof":[511,522,527]},
+    {"id":"the-glance","takes":["shift","rest"],"scale":4,"angle":"match","light":"autumn","zoom":[0.761,0.786],
+     "captions":{"shift":"A quick glance","rest":"One eye stays open"},"proof":[2185,2202,2221,2237,2260]},
+    {"id":"two-sides","takes":["rest"],"scale":4,"angle":"eye","light":"autumn","zoom":[1.05,1.17],
+     "split":true,"caption":"Both eyes at once","proof":[2225,2237,2253]},
+    {"id":"first-speed","takes":["turn"],"scale":1,"angle":"face","angleFromFront":40,"above":-8,
+     "light":"dusk","zoom":[0.89,0.89],"proof":[509,532]},
+    {"id":"last-speed","takes":["shift","rest"],"scale":1,"angle":"front","angleFromFront":14,"above":-12,
+     "light":"dusk","zoom":[0.91,0.91],"proof":[2188,2237,2259],"fade":true}
+  ],
+  "labels":{"standard":"Recorded speed","slow":"Quarter speed","scale":4,
+    "gradient":"#111015","shade":0.62,"left":0.053,"base":0.894,"title":0.079,"line":0.078,
+    "small":0.022,"name":0.043,"credit":0.023,"titleTop":0.615,"accent":"#ffc58b","color":"#fff9ec",
+    "brand":"FIELDWORK","titleFace":"Georgia, 'Liberation Serif', serif","textFace":"Arial, 'Liberation Sans', sans-serif",
+    "start":0.28,"end":0.37,"split":0.0023,"baseline":0.052,"code":"#223029"},
+  "comparison":{"scale":4,"zoom":1.41,"takes":["turn","shift","rest"],"bar":0.09,"inside":0.025,
+    "reference":"Source","model":"Animation","size":0.03,"label":"FRAME","marker":0.005,"ink":"#071512",
+    "soft":"#ffc58b","clear":"#fff9ec","dot":0.002,"caption":"Lid opening","without":"No mark"}
+}

@@ -1,0 +1,9 @@
+{
+  "result":"endpoint.json",
+  "vote":{"window":0.32,"spread":7,"score":0.83,"minimum":6,"start":0.32,"stop":0.68},
+  "ray":{"floor":0.16,"sigma":3.0,"arc":0.58,"rays":85,"extent":54,"turn":0.196,
+    "margin":2.5,"support":0.27,"temperature":1.7,"validLength":22,"full":0.75,
+    "travel":17,"maxTurn":0.29,"gain":0.88},
+  "driver":{"clip":"outline","baseline":"image","maxZ":0.208,"maxY":0.112,
+    "angle":0.94,"position":0.95,"height":0.9}
+}

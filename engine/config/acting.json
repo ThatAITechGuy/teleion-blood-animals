@@ -1,0 +1,44 @@
+{
+  "gesture":{
+    "turn":0.875, "pitch":0.427, "neck":0.186,
+    "lookLead":0.146, "eyes":0.847, "glance":0.17, "breath":0.014,
+    "earTurn":0.382, "earBend":0.412, "headRoll":0.229,
+    "earRest":0.104, "earBeat":7.93, "earShift":0.18, "tailBeat":1.286,
+    "tilt":0.113, "reach":0.098, "breathYaw":0.021,
+    "idle":0.027, "steady":0.296,
+    "lower":{"neck":1.117,"pitch":0.754,"chest":0.14,"spine":0.089},
+    "individual":{
+      "squirrel":{"neck":0.899,"pitch":0.642,"chest":0.056,"spine":0.065}
+    },
+    "nosePulse":3.24, "noseTilt":0.029, "lids":0.058, "noseForward":0.017
+  },
+  "balance":{
+    "sit":0.318, "axis":1.078, "bend":0.727, "lookDown":0.566,
+    "base":0.116, "turnTail":0.81, "curlTail":0.15, "stepUp":0.159,
+    "riseStart":0.026, "release":0.115, "hands":0.91, "lift":0.114,
+    "brace":0.37, "elbow":0.79, "reach":0.136, "limit":0.018,
+    "width":1.28, "heel":0.78, "chest":0.64, "center":1.128,
+    "thumb":0.37, "cup":0.409,"gripAngle":0.173, "open":-0.81
+  },
+  "path":{
+    "gallopLift":1.53,"trotLift":1.18,"lead":0.786,"ramp":0.153,"rest":0.00001,"reach":0.415,"turnStride":0.83,
+    "strideMinimum":0.46,"shortLift":0.76,"liftFrom":0.011,"liftTo":0.217,
+    "maximumAngle":0.707, "turnLock":0.76, "maxSlope":0.001,
+    "turnLift":0.29, "lateral":0.083
+  },
+  "edit":{
+    "previewWidth":1152,"aspect":[16,9],"thumbnail":[256,144],"sampleAt":0.52,"history":56,
+    "minDistance":0.15,"maxDistance":24,"wheel":0.0017,"angle":0.0065,"pan":0.0018,"endStop":0.007,
+    "epsilon":0.0001,"digits":4,"maxFps":60,"fps":30,"previewFps":24,"maxDelta":0.25,
+    "warningMs":3800,"releaseMs":12000,"thumbQuality":0.81,"thumbDelay":360,"thumbPause":125,
+    "intro":{"time":0.28,"duration":5,"offset":[-0.63,0.97,3.97],"target":[0,0.86,0],"lens":31,"aperture":0.76},
+    "direct":{"cueSpan":0.52,"turn":90,"spread":0.86,"pace":1.56,"bound":9.55,"move":2.1,"face":"eyes"},
+    "export":{"width":1280,"fps":24,"keyInterval":2,"chunkLimit":5,"rate":5400000,"maxSeconds":600}
+  },
+  "limits":{
+    "actors":10,"props":64,"shotCount":1024,"maxSeconds":7200,"keys":4096,"points":4096,
+    "maxPosition":500,"maxDamping":0.65,"shutterTaps":7,"maxTitle":96,"maxText":320,"maxSource":2000000,
+    "minScale":0.06,"maxScale":5,"minDuration":0.08,"maxDuration":900,
+    "minLens":6,"maxLens":105,"step":0.001,"snap":0.0000001,"minRadius":0.005,"maxRadius":0.85
+  }
+}

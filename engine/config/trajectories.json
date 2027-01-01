@@ -1,0 +1,266 @@
+[
+  {
+    "file": "dog_back_001.bvh",
+    "split": "validation",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_back_001.bvh",
+    "size": 3089287,
+    "git_blob": "caa39bf702990ed5a347c9ee4833bd30ea6a45a8",
+    "sha256": "b2236a582a522904140d0095dec1cd9db3cbe0794b1ce4bce66f31e9e009ad26"
+  },
+  {
+    "file": "dog_back_002.bvh",
+    "split": "test",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_back_002.bvh",
+    "size": 4612340,
+    "git_blob": "980787ece5df9b18a0332936fa66ec877f60dc89",
+    "sha256": "97a38312244481e6ddf560271952db5a1e227b1eb9ac36d7c7e5f5bb9eaf1199"
+  },
+  {
+    "file": "dog_fast_run_02_004.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_fast_run_02_004.bvh",
+    "size": 10051393,
+    "git_blob": "d92d2fea0444881291ab0845db4e8161e6ce5aa9",
+    "sha256": "76fcc58015d733aa1ad0ee4431407028bc1101e7622c69ccaa7cc8c598c4a4b3"
+  },
+  {
+    "file": "dog_fast_run_02_005.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_fast_run_02_005.bvh",
+    "size": 9710643,
+    "git_blob": "f0eb6690dae5a88dec1488f60c5c41ce150820f7",
+    "sha256": "259d2a94ee215c18cfed54d1950f664e200fe0c7b266341fcbe6e961fdfddbe6"
+  },
+  {
+    "file": "dog_fast_run_02_006.bvh",
+    "split": "validation",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_fast_run_02_006.bvh",
+    "size": 12516625,
+    "git_blob": "67fb285327517073a01e4b6b52de1d8ee1b6a407",
+    "sha256": "c6a27e7188642bbfa02eea37f06961634293461457be041939619d5a0cb9cb38"
+  },
+  {
+    "file": "dog_fast_run_02_007.bvh",
+    "split": "test",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_fast_run_02_007.bvh",
+    "size": 17135018,
+    "git_blob": "3f58a5d31af905544db4aa1b3c9ffb15ad0373f0",
+    "sha256": "a4b7e0ce9c9f89f587b2b7fc92edeb8ab5d569c80b55a956b6c2f517bfbc5a32"
+  },
+  {
+    "file": "dog_fast_run_02_008.bvh",
+    "split": "legacy_review",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_fast_run_02_008.bvh",
+    "size": 11560439,
+    "git_blob": "f30e17f459f9ef5bbf3b544e65b790d0226a9e09",
+    "sha256": "e13ebb09c9d36b258a9f6b51e6ebf5304240310899edc5f3cdc79d2b3838cbf7"
+  },
+  {
+    "file": "dog_hit_001.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_hit_001.bvh",
+    "size": 11241850,
+    "git_blob": "d2b8f20797cdcd8e3ce06aa5e683ba126c14581a",
+    "sha256": "c08e721c7fc5e112f646c4bcbe4dfdea3e77228d6cbf906d2c1caa47dcddf0bd"
+  },
+  {
+    "file": "dog_idle_001.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_idle_001.bvh",
+    "size": 9716618,
+    "git_blob": "d7dce39da727e5214352b22693486d3795e103c2",
+    "sha256": "101aad0bbbd80ecd4423875b97589de73c2a0ef7fe5b066dd1fc12057cd14179"
+  },
+  {
+    "file": "dog_idle_002.bvh",
+    "split": "legacy_review",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_idle_002.bvh",
+    "size": 2935556,
+    "git_blob": "9c4909001c790029f8bb815f8623eb4c67bfecea",
+    "sha256": "17f81b6d0d0ca439067e51bdf28405347377702514098ca9871a2b117504d2c1"
+  },
+  {
+    "file": "dog_idle_003.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_idle_003.bvh",
+    "size": 4922478,
+    "git_blob": "24f3fb74c58f4c623433f760d52bb6c277a91c32",
+    "sha256": "7bcb0ed4886934e2d2b6426f1d9a712146eb575653eb2475fd359c3c7520fb00"
+  },
+  {
+    "file": "dog_idle_004.bvh",
+    "split": "test",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_idle_004.bvh",
+    "size": 4064623,
+    "git_blob": "ef505702be34e5ec2c46b15dded75b15363daeb7",
+    "sha256": "7f3dec4ea56aeeecce4dc6526be706310d7ea94ab5d5f8f54ba563fb163820a5"
+  },
+  {
+    "file": "dog_jump_002.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_jump_002.bvh",
+    "size": 3560604,
+    "git_blob": "9030e4bdbac6ae455febe82d0ad6b7f0a855fa96",
+    "sha256": "dd20505e0d5ae53332cb70e67b3eb78976f5dc0f4edef36b6556fb4381177e03"
+  },
+  {
+    "file": "dog_jump_003.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_jump_003.bvh",
+    "size": 3681903,
+    "git_blob": "663eb7f81a493e3ad4f4a1d66de2df22cc2aa82e",
+    "sha256": "12e539a24403fe33cdd8c32a52870bce2c34a03366982325e908650b5da5ae96"
+  },
+  {
+    "file": "dog_jump_004.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_jump_004.bvh",
+    "size": 7177759,
+    "git_blob": "e09094fe5602c8ef9b2589c12a87ff3ecb02c888",
+    "sha256": "0cc02b835e19d7c1bfb9a0fd8e986a51febf3827b25130be27e76553dbbec2b8"
+  },
+  {
+    "file": "dog_jump_006.bvh",
+    "split": "validation",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_jump_006.bvh",
+    "size": 5416001,
+    "git_blob": "3fee0a433ffca4abdb4b73fd6860b93d7bb50168",
+    "sha256": "60a1a112a7a890383e15a1027668daa35ba3d4b9452ea3bc90aa14b0f73f5899"
+  },
+  {
+    "file": "dog_jump_007.bvh",
+    "split": "legacy_review",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_jump_007.bvh",
+    "size": 4945133,
+    "git_blob": "953b373660c6c58f7b6cace453d70c91c2d47d55",
+    "sha256": "77c2874c795670d446d86531271a0b6b49524b9e125a9f076df0d51fc29575b7"
+  },
+  {
+    "file": "dog_jump_high_001.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_jump_high_001.bvh",
+    "size": 5769858,
+    "git_blob": "6670b1ac3cf7aebefd656683233d7995713aa2c3",
+    "sha256": "28cf49c521329a55f3e44b1d332763cdd0916de756ce2b5f48077a666bdc622b"
+  },
+  {
+    "file": "dog_jump_high_002.bvh",
+    "split": "test",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_jump_high_002.bvh",
+    "size": 7878316,
+    "git_blob": "c77ffaef1cd71da06bfe70f4a6396232118c5890",
+    "sha256": "f0821b9d1b016621411c7fc4e23687efd9dce5bd96de11117150e6ddf0d2adc0"
+  },
+  {
+    "file": "dog_play_001.bvh",
+    "split": "validation",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_play_001.bvh",
+    "size": 15631656,
+    "git_blob": "92c460f283f3e4b3f1a95706790a9ce2d8e265e9",
+    "sha256": "d27c0c0d32d5539f42a6d1c2531b110913bbc7f6b031a17bc5b1a726f8d30f60"
+  },
+  {
+    "file": "dog_play_002.bvh",
+    "split": "test",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_play_002.bvh",
+    "size": 17931437,
+    "git_blob": "8655962858dafa7e89f0b43db98db6a3d804b6e2",
+    "sha256": "1e30bdffb209a797e215f93ba07f04b03b0a265530f0ddfdb7db38648f3facd0"
+  },
+  {
+    "file": "dog_quad_run_001.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_quad_run_001.bvh",
+    "size": 13912373,
+    "git_blob": "879f4762dd00b391bb0d6d4c11ec840654f14189",
+    "sha256": "bace8c15a8011e25df53f0209c6ca14d1dc327dd55e14493bc367dcd95aaaee1"
+  },
+  {
+    "file": "dog_quad_run_002.bvh",
+    "split": "legacy_review",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_quad_run_002.bvh",
+    "size": 9399619,
+    "git_blob": "8d98f6ef91dbd64e0ff4925971ceb511d2a99c63",
+    "sha256": "39f5a8d3e906ddd7532f54c2f7a621f709f4051a79ce13e09ffa72e09b606b6d"
+  },
+  {
+    "file": "dog_quad_walk_001.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_quad_walk_001.bvh",
+    "size": 41503987,
+    "git_blob": "82ff5b03af4247bfb2524bb313f155156fcc77b2",
+    "sha256": "ddefe1465b2bfc5d6c6fabd2d10c8e43dd36766727ff73bff03ccc411a6ec602"
+  },
+  {
+    "file": "dog_quad_walk_002.bvh",
+    "split": "legacy_review",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_quad_walk_002.bvh",
+    "size": 57015918,
+    "git_blob": "c99015654fefba6935815187e73519d8601e2ca9",
+    "sha256": "8a58e6952d5c0d288bb854917fccf5743b32c065cb32e69982e47d16c5d74e81"
+  },
+  {
+    "file": "dog_quad_walkrun_001.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_quad_walkrun_001.bvh",
+    "size": 3654675,
+    "git_blob": "e1e00063b3ac5e5474b0a88a51daeac0eb073feb",
+    "sha256": "e1404dc6fd2e4f0fbec4a6878d2dfe27d8a6d51cf7460824f79f6738051ef7a5"
+  },
+  {
+    "file": "dog_quad_walkrun_005.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_quad_walkrun_005.bvh",
+    "size": 3510370,
+    "git_blob": "2145b13903788da78eb11f1d79f4811275c189b3",
+    "sha256": "474f6a6e8977e37c0b52f0f4e8543301cc9945839bf9e8ab67d0439c32a66809"
+  },
+  {
+    "file": "dog_quad_walkrun_006.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_quad_walkrun_006.bvh",
+    "size": 3782038,
+    "git_blob": "0c610dc6bb638de6776530ea17e924b7f9d348da",
+    "sha256": "f575cef3e4a0ac247f185d9beda29ab86a7ec95aed2ffe79739bf7d642e70013"
+  },
+  {
+    "file": "dog_quad_walkrun_007.bvh",
+    "split": "test",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_quad_walkrun_007.bvh",
+    "size": 2536994,
+    "git_blob": "01c056ebe9e413358b57b61ba2285fe41ae172a3",
+    "sha256": "4de09bffd8fb3d26f32a5e8d2a0e38bf8db3ed8256cdce9110a659425041f851"
+  },
+  {
+    "file": "dog_star_walk_001.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_star_walk_001.bvh",
+    "size": 25078646,
+    "git_blob": "b276b7af69e1e484a36eea46184478f8ae178f57",
+    "sha256": "3010c3814d9700a585f29ebe3af8dc05a3164bd48dccae0018f0c861ac7b5450"
+  },
+  {
+    "file": "dog_star_walk_003.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_star_walk_003.bvh",
+    "size": 14207412,
+    "git_blob": "517da101b8d4f55d7e8c731bb55dc1d62d9b1d2a",
+    "sha256": "0c0b6ff06151ebd9a649ce0111c416269e4e9288b64dc71f4724f8124a413274"
+  },
+  {
+    "file": "dog_zig_walk_001.bvh",
+    "split": "train",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_zig_walk_001.bvh",
+    "size": 11706455,
+    "git_blob": "952e8ac1bd509b01bb16b6b1b44f3cc46cae0b58",
+    "sha256": "922fd11781dcb80e5847657b4d5f8d46ef2adfbb9ed826a68b1e58ffb795cea3"
+  },
+  {
+    "file": "dog_zig_walk_002.bvh",
+    "split": "legacy_review",
+    "source": "https://raw.githubusercontent.com/Tencent-RoboticsX/lifelike-agility-and-play/master/data/raw_mocap_data/dog_zig_walk_002.bvh",
+    "size": 11152721,
+    "git_blob": "0f860b1856b0a24d78fcd6bf2d51a2670fb91db3",
+    "sha256": "41849b8687ebe1ae19747a70c3b8036232f2daa821246826e32df0a45b2880ad"
+  }
+]

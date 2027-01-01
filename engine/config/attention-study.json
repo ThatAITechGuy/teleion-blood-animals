@@ -1,0 +1,9 @@
+{
+ "events":["shift","rest"],"frameSpan":[2185,2260],
+ "reflection":{"roi":[1490,337,1698,465],"channels":[140,140,93],"blueRatio":1.04,
+               "pixels":[62,318],"trackStep":18,"minimumFrames":3},
+ "exposure":{"roi":[926,0,1265,181],"red":80,"ratio":1.12,"radius":2,
+             "open":[[2185,2203],[2246,2260]],"folded":[2213,2220],
+             "stride":2,"blend":0.16,"contrast":20000,"digits":6},
+ "marks":"attention.csv","model":"attention.json"
+}

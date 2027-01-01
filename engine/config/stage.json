@@ -1,0 +1,210 @@
+{
+  "presets": {
+    "grove": {
+      "title": "Woodland",
+      "top": "#2c4038",
+      "middle": "#829175",
+      "base": "#555e43",
+      "fog": "#e3cc92",
+      "shadow": "#232f2b",
+      "stem": "#99915c",
+      "rim": "#fee3af",
+      "dirt": "#625440",
+      "floor": "#6d7452",
+      "light": "#aa9461",
+      "shade": "#383b28",
+      "fogPower": 0.91,
+      "grass": true,
+      "trees": true
+    },
+    "studio": {
+      "title": "Studio",
+      "top": "#142728",
+      "middle": "#385451",
+      "base": "#416059",
+      "fog": "#729383",
+      "shadow": "#122320",
+      "stem": "#749283",
+      "rim": "#dff1e3",
+      "dirt": "#354e48",
+      "floor": "#536f65",
+      "light": "#5b796b",
+      "shade": "#273c3c",
+      "fogPower": 0.58,
+      "grass": false,
+      "trees": false
+    },
+    "snow": {
+      "title": "Winter",
+      "top": "#667c80",
+      "middle": "#a5b5b3",
+      "base": "#c3d1d1",
+      "fog": "#fffce6",
+      "shadow": "#2c424a",
+      "stem": "#8d8165",
+      "rim": "#fff4cf",
+      "dirt": "#909f9d",
+      "floor": "#dfebf0",
+      "light": "#fff4eb",
+      "shade": "#99aeb7",
+      "fogPower": 0.79,
+      "grass": false,
+      "trees": true
+    },
+    "sand": {
+      "title": "Sandstone",
+      "top": "#bca78b",
+      "middle": "#dcc3a1",
+      "base": "#d3b594",
+      "fog": "#fff0d2",
+      "shadow": "#5c4935",
+      "stem": "#8d8165",
+      "rim": "#ffe6c9",
+      "dirt": "#b2987f",
+      "floor": "#c8ae8d",
+      "light": "#dfc8a6",
+      "shade": "#957e67",
+      "fogPower": 0.77,
+      "grass": false,
+      "trees": false
+    }
+  },
+  "land": {
+    "seed": 837136,
+    "background": [
+      1536,
+      960
+    ],
+    "softness": 18,
+    "rays": 53,
+    "bokeh": 196,
+    "layers": [
+      [
+        51,
+        0.71,
+        0.019,
+        0.193
+      ],
+      [
+        18,
+        0.86,
+        0.041,
+        0.209
+      ],
+      [
+        7,
+        0.93,
+        0.068,
+        0.24
+      ]
+    ],
+    "shadows": 1024,
+    "range": 34,
+    "patch": 6.5,
+    "stems": 4200,
+    "stones": 86,
+    "canopy": 0.25,
+    "edgeFade": 0.49,
+    "tiles": 52,
+    "span": 9.8,
+    "path": 0.6,
+    "pad": 0.006,
+    "shadowAlpha": 0.34,
+    "maxDensity": 1.65,
+    "continuity": 0.351,
+    "pixelRatio": 1.61,
+    "sheen": 0.32,
+    "air": 0.009,
+    "floors": 0.212
+  },
+  "camera": {
+    "fov": 24,
+    "near": 0.055,
+    "far": 92,
+    "orbitGain": 0.0082,
+    "zoomRate": 0.0014,
+    "minZoom": 0.34,
+    "maxZoom": 3.36,
+    "polarMin": -1.39,
+    "polarMax": 1.21,
+    "transition": 0.38,
+    "framing": 1.102,
+    "faceWidth": 1.76,
+    "bodyHeight": 1.17,
+    "padding": 0.106,
+    "depth": 0.25,
+    "angles": {
+      "study": [
+        1.154,
+        0.123
+      ],
+      "side": [
+        1.571,
+        0.02
+      ],
+      "portrait": [
+        0.693,
+        0.075
+      ],
+      "front": [
+        0,
+        0.051
+      ],
+      "above": [
+        1.47,
+        0.84
+      ],
+      "follow": [
+        2.719,
+        0.143
+      ],
+      "orbit": [
+        0.394,
+        0.151
+      ],
+      "paws": [
+        1.35,
+        0.114
+      ],
+      "hocks": [
+        1.765,
+        0.15
+      ],
+      "belly": [
+        1.42,
+        0.013
+      ],
+      "ventral": [
+        1.4,
+        -1.083
+      ]
+    },
+    "fitCount": 32,
+    "extraMargin": 0.041,
+    "furTrim": 0.81,
+    "overlap": 0.667,
+    "focusEase": 6.38,
+    "snap": 0.008,
+    "pawHeight": 3.7,
+    "pawWidth": 3.82,
+    "pawSpace": 1.29,
+    "pawOrbit": 0.32,
+    "abdomenSpan": 1.013
+  },
+  "timeline": {
+    "speeds": [
+      0.25,
+      0.5,
+      0.75,
+      1,
+      1.5,
+      2
+    ],
+    "steps": 16,
+    "rate": 1,
+    "previewStep": 0.03333333333333333,
+    "digits": 2,
+    "lockout": 40,
+    "dragLimit": 3.5
+  }
+}

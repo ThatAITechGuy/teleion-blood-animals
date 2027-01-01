@@ -1,0 +1,21 @@
+{
+ "passes": [
+  {"id":"undercoat","label":"Undercoat","layer":1},
+  {"id":"down","label":"Short fibers","layer":2},
+  {"id":"guards","label":"Guard hairs","layer":3},
+  {"id":"vibrissae","label":"Whiskers","layer":4},
+  {"id":"eyes","label":"Eyes and lids","layer":5},
+  {"id":"nose","label":"Nose and lips","layer":6},
+  {"id":"paws","label":"Pads and claws","layer":7},
+  {"id":"organ","label":"Viscera","layer":8},
+  {"id":"anatomy","label":"Body tissues","layer":9},
+  {"id":"overlay","label":"Mass marker","layer":10}
+ ],
+ "trace": {
+  "leaf":8,"samples":15,"cinema":26,"bias":0.0013,"epsilon":1e-8,"maxCoordinate":10000,
+  "pole":0.935,"reach":0.917,"gain":1.46,"floor":0.37,"blur":0.571,"passes":2,
+  "phase":0.593,"turn":0.61803398875,"rim":0.48,"near":0.97,"outside":1.62,
+  "band":0.31,"feather":0.29,"dot":-0.14,"min":0.025,
+  "focus":{"auto":"Camera focus","face":"Face","joints":"Joints","all":"Full surface","off":"Off"}
+ }
+}

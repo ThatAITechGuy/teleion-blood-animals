@@ -1,0 +1,108 @@
+{
+  "activity": {
+    "solverIterations": 1800,
+    "tree_depth": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      10,
+      14,
+      20
+    ],
+    "penalties": [
+      0.01,
+      0.1,
+      1,
+      10
+    ]
+  },
+  "forecast": {
+    "seed": 2351,
+    "penalties": [
+      0.1,
+      1,
+      5,
+      15,
+      50
+    ],
+    "hidden": [
+      192,
+      384,
+      576,
+      768
+    ],
+    "bandwidth": [
+      0.083,
+      0.13,
+      0.18,
+      0.253,
+      0.46
+    ],
+    "fitLimit": 0.05,
+    "batch": 512,
+    "eps": 1e-06,
+    "previousTraining": [
+      "dog_fast_run_02_004.bvh",
+      "dog_fast_run_02_005.bvh",
+      "dog_idle_001.bvh",
+      "dog_jump_002.bvh",
+      "dog_jump_003.bvh",
+      "dog_jump_004.bvh",
+      "dog_jump_high_001.bvh",
+      "dog_quad_run_001.bvh",
+      "dog_quad_walk_001.bvh",
+      "dog_quad_walkrun_001.bvh",
+      "dog_quad_walkrun_005.bvh",
+      "dog_star_walk_001.bvh",
+      "dog_zig_walk_001.bvh"
+    ],
+    "ramp": 0.63,
+    "swap": [
+      1,
+      0,
+      3,
+      2,
+      5,
+      4,
+      7,
+      6
+    ],
+    "packets": [
+      "raw",
+      "symmetric",
+      "context"
+    ],
+    "drop": 0.007,
+    "initial": 48,
+    "gate": 0.98,
+    "frequency": 0.12,
+    "decay": 0.125,
+    "histories": [
+      6,
+      10
+    ],
+    "body_features": [
+      "pitch",
+      "pitch_velocity",
+      "speed",
+      "side",
+      "yaw",
+      "head_height",
+      "climb"
+    ],
+    "tiers": [
+      "train",
+      "validation",
+      "test",
+      "legacy_review"
+    ],
+    "ridgeGrid": [
+      0.1,
+      1,
+      5
+    ],
+    "revision": 2
+  }
+}

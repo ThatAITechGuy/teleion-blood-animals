@@ -1,0 +1,7 @@
+{
+  "local":{"port":8404},
+  "movie":{"fps":24,"width":1600,"height":900,"quality":16,"threads":3,"preset":"fast","pixelFormat":"yuv420p","codec":"libx264","timeout":90000},
+  "segments":{"seconds":3,"attempts":3,"reserve":536870912,"maxStateBytes":33554432,"version":1},
+ "film":{"width":1920,"height":1080,"fps":30,"detail":"cinema","rays":"off","shutter":0.41,"samples":1,"limit":6,"interval":30,"minSeconds":0.001},
+  "compare":{"width":1600,"height":1060,"slow":4,"columns":2,"azimuth":-1.571,"elevation":0.018,"zoom":1.055,"stage":"studio","detail":"studio","fps":30}
+}

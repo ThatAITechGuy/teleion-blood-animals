@@ -1,0 +1,14 @@
+{
+ "fox": {
+    "floor":135, "rowRadius":40, "left":115, "right":220, "xMin":20, "xMargin":20,
+    "yMin":235, "yMargin":20, "strideX":25, "strideY":10, "window":27, "depth":3,
+    "maxResidual":1.5, "minTracks":5, "digits":6,
+    "search": {
+      "gain":[0,0.19,0.36,0.53,0.7], "anchor":[-0.064,-0.036,-0.018,0,0.018],
+      "duty":[0.457,0.487,0.517], "blend":[0.34,0.67,1.0],
+      "anglePenalty":0.009,"distancePenalty":1,"verticalPenalty":1,"nosePenalty":0.3,
+      "motionPenalty":1.2,"minHeight":-0.1,"speedLimit":13.8,"probes":240,
+      "stepPenalty":0.02,"changePenalty":0.01,"sampleRate":241, "testSeconds":1.0, "shortlist":18
+    }
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "fox": {
+    "feature":"dark distal centroid relative to the top of a moving colour mask",
+    "chromaFloor":-6, "channel":"green", "smoothPixels":3,
+    "componentFloor":18000, "edgePercent":0.05, "anchorShift":142,
+    "band":6, "topPercent":2, "startX":-170, "endX":112,
+    "startY":87, "endY":195, "cutoff":48, "originY":85, "scaleY":70,
+    "power":2, "minMass":1, "margin":5, "minContrast":0.1, "digits":6,
+    "template":[652,666], "offset":1
+  }
+}

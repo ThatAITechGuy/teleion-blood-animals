@@ -1,0 +1,23 @@
+{
+  "probe":{"edgeFraction":0.21, "thresholds":[0.35,0.5,0.65],"minSignal":12,"minSide":3,"settle":3,"digits":4,"temporalBand":0.08},
+  "crossing":{
+    "id":"EOOBsHST0S4","sha256":"b6ab29159319afadb5966d012d654decbc8a5a37fd29dce56521ecc9a21225fa",
+    "source":"https://www.youtube.com/watch?v=EOOBsHST0S4",
+    "author":"jeremie laflamme",
+    "events":[
+      {"role":"hind","cursor":40,"x":99,"y":421,"radius":11,"lookback":17},
+      {"role":"fore","cursor":47,"x":358,"y":416,"radius":11,"lookback":16},
+      {"role":"hind","cursor":59,"x":350,"y":418,"radius":11,"lookback":16}
+    ]
+  },
+  "slow":{
+    "id":"DHHwVsRH0Ss","sha256":"2df3d56c5c87c2bbc547fb6beba225d7a433cc7faf748395b7f4a3eaacf83d07",
+    "source":"https://www.youtube.com/watch?v=DHHwVsRH0Ss",
+    "author":"Francis wyffels",
+    "events":[
+      {"role":"fore","cursor":134,"x":305,"y":246,"radius":12,"lookback":54},
+      {"role":"hind","cursor":251,"x":308,"y":247,"radius":12,"lookback":38},
+      {"role":"fore","cursor":285,"x":104,"y":237,"radius":11,"lookback":36}
+    ]
+  }
+}

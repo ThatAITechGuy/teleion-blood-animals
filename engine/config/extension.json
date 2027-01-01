@@ -1,0 +1,8 @@
+{
+ "opening":{"from":0.48,"peak":0.799,"release":0.884,"to":1,"angle":0.36},
+ "envelope":{"stations":[0.085,0.15,0.215,0.28,0.345,0.41,0.475,0.54],
+  "spread":3,"limit":0.31,"floor":0.05,"maxSlope":1.32,"minCount":5,"digits":6,
+  "flex":0.93,"residual":0.17,"decay":[0.052,0.08,0.11,0.155,0.20],
+  "harmonics":[0,1,2,3],"penalty":[0.001,0.01,0.1,1.0],
+  "ridge":0.00001,"huber":0.013,"iterations":7,"maxSlopeFit":1.6,"minSlopeFit":-0.1}
+}

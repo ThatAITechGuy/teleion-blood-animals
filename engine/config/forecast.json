@@ -1,0 +1,33 @@
+{
+  "version": "temporal-1",
+  "purpose": "Visible toe coordinates in one panning recording. This is a within-shot prediction check.",
+  "inputs": {
+    "early": "9c1bc88904c3ab8a1f5d81227baedcaf3c7e5ad3af15eb1092ec10c2388b01c1",
+    "later": "72a5c79155b2703868d5eb09f8ac1e45fcdfe022842c196c9c9ab68344e8a6f1"
+  },
+  "legs": ["Fore A", "Fore B", "Hind A", "Hind B"],
+  "families": [0,0,1,1],
+  "split": {
+    "trainingEnd": 26,
+    "validationStart": 28,
+    "reason": "Leave one blank frame. Drop bursts that straddle these blocks during validation. Refit on all early marks after selection."
+  },
+  "maxSeparation": 2,
+  "continuity": "A single unseen instant may interrupt a burst. Require two adjacent input frames and an explicitly marked endpoint. No filling of gaps.",
+  "horizons": [1,2,3],
+  "clock": "33, 67 and 100 ms rounded at the recording rate. Each forecast uses the last two positions and optionally the time since this visible burst began.",
+  "features": {
+    "drift": [],
+    "motion": ["dx","dy"],
+    "limb": ["dx","dy","family"],
+    "elapsed": ["dx","dy","age"],
+    "combined": ["dx","dy","family","age"]
+  },
+  "penalties": ["1/16","1/2","4","1/256","0"],
+  "expansion": "Initial early-only sweep used 1/16, 1/2 and 4. Each horizon selected the lower edge, so add 1/256 and the physical lower limit of zero before evaluating later data. The drift model represents the infinite-penalty limit.",
+  "firstSelection": "d96fefb3b82f8b9b3066b758c787ac486bde941eb26a11cd8ec81afe40c789b4",
+  "objective": "Minimum mean Euclidean endpoint distance on validation, separately per horizon. Break ties by declaration order. Scale each ridge term by that training feature's sum of squared deviations. Unpenalized intercept.",
+  "digits": 6,
+  "precision": "Report pixels to six decimal places for stable numerical comparisons. Input marks are integer pixels.",
+  "output": "studies/forecast.json"
+}

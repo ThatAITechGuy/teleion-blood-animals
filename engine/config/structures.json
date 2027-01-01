@@ -1,0 +1,98 @@
+{
+ "sections":{
+   "compression":{"capacity":0.35,"share":0.98,"spread":3,"squeeze":[0.48,0.74]},
+   "taper":{"start":0.044,"end":0.322,"cap":0.952,"fraction":0.966},
+   "curvature":0.696,"smoothing":2,"neighbor":0.542,"keep":0.08,"passes":16,"reduce":0.7
+ },
+ "framework": {
+   "ribs":13, "ribRadius":0.038, "depth":0.672, "sternum":0.054, "rung":1.392,
+   "spine":0.117,"process":0.147,"spinous":0.253,"transverse":0.223,"pedicle":0.086,
+   "plate":0.362,"cartilage":"#d4ceb2","accent":"#efcea1","enamel":"#fff8da","dark":"#824840",
+   "enamelSteps":7,"arch":0.339, "roots":0.263, "canine":0.209, "incisor":0.102,
+   "girdle":0.61, "girdleTop":0.643, "length":0.369, "taper":0.483,
+   "crest":0.139,"cap":0.522,"groove":0.43,"sinew":0.31,"flatten":0.33,
+   "digits":0.33,"tarsal":0.294,"heel":0.218,"breath":0.021,"fontanel":0.033
+ },
+ "surface":{
+   "pigment":"#ae3930","insertion":"#e8bca1","seam":"#69131d","lateral":0.86,
+   "highlight":"#de7564","fibers":371,"tension":0.143,"spread":0.25,
+   "tendon":0.32,"crown":0.082,"belly":0.55,"relief":0.00088,"detail":1.06,
+   "smoothing":4,"blend":0.63,
+   "attachments":[
+     ["Thoracic trapezius",0.26,1.12,-0.045,0.29,0.132,0.27,0.91],
+     ["Latissimus dorsi",0.608,0.835,0.04,-0.43,0.185,0.42,0.96],
+     ["External oblique",0.23,0.07,0.836,-0.783,0.209,0.25,0.87],
+     ["Deltoid",-0.047,0.566,-0.056,-0.615,0.098,0.55,0.99],
+     ["Long triceps",0.061,-0.099,0.164,-1.316,0.112,0.31,0.86],
+     ["Middle gluteal",0.828,0.845,1.065,-0.029,0.101,0.54,0.84],
+     ["Tensor fasciae latae",0.883,0.196,0.786,-0.979,0.102,0.66,0.99],
+     ["Biceps femoris",1.026,0.212,0.908,-1.428,0.121,0.50,0.93],
+     ["Semitendinosus",1.115,0.313,0.939,-1.001,0.061,0.43,0.88]
+   ],
+   "islands":{"cell":57,"patch":14,"scale":0.49,"opacity":0.41,"bump":0.00061,"brown":"#c68b5e","light":"#ffe2a6"},
+   "hide":{"pore":416,"mottle":9,"freckle":153,"jitter":0.36,"bump":0.00015,"wash":"#ceb2a2","shade":"#815346"}
+ },
+ "wall": {
+    "longitudinal":44,"radial":42,"back":0.024,"flank":0.913,"front":0.025,
+    "end":0.916,"contract":0.045,"raise":0.021,"depth":0.862,"midline":0.044,
+    "rectus":0.724,"rim":0.134,"septa":6,"stripe":71,"grain":0.086,
+    "linea":"#e0b693","rectusTint":"#bf4741","oblique":"#af3b34","deep":"#7f272a",
+    "external":"#b5473e","thorax":"#a74036","deepAxis":0.74,"thoracic":0.443,
+    "attachment":0.935,"divisions":0.27,"stagger":0.072,"border":0.102,"transverse":0.19,
+    "sheath":"#edbe92","fiber":"#e99073","muscle":"#c54c46","edge":"#8a2828",
+    "serrations":8,"costal":0.417, "ventral":0.776, "origin":0.16, "strength":0.081
+ },
+ "facial": {
+    "segments":19,"orbital":1.263,"lid":0.703,"ring":0.196,"lip":0.053,
+    "globe":"#542627","sclera":"#dbc4a4","under":"#8c292b","auricular":"#be4740",
+    "fascia":"#db8765","jaw":"#b94137","nasal":"#da6654","temporal":"#982c2c",
+    "slip":0.083,"pads":0.498,"roll":0.377,"eyeDepth":0.924,
+    "fibers":[
+      ["Temporalis",[0.47,0.496,0.407],[0.646,-0.063,-0.192],0.282,0.374,"temporal"],
+      ["Masseter",[0.716,-0.086,-0.136],[0.655,-0.556,-0.26],0.212,0.389,"jaw"],
+      ["Masseter, ventral",[0.721,-0.186,-0.233],[0.528,-0.735,-0.592],0.157,0.247,"under"],
+      ["Zygomaticus",[0.856,-0.046,0.026],[0.547,-0.61,-0.934],0.06,0.087,"fascia"],
+      ["Buccinator",[0.633,-0.387,-0.353],[0.37,-0.637,-1.42],0.11,0.158,"jaw"],
+      ["Lip elevator",[0.389,0.12,-0.748],[0.23,-0.406,-1.746],0.062,0.058,"nasal"],
+      ["Levator nasolabialis",[0.116,0.408,-0.411],[0.174,-0.143,-1.615],0.086,0.067,"jaw"],
+      ["Caninus",[0.409,-0.244,-0.922],[0.325,-0.465,-1.565],0.06,0.079,"nasal"],
+      ["Orbicularis oris",[0.512,-0.614,-0.776],[0.212,-0.667,-1.731],0.062,0.061,"under"],
+      ["Chin flexor",[0.333,-0.821,-0.99],[0.092,-0.809,-1.631],0.058,0.067,"jaw"],
+      ["Digastricus",[0.561,-0.42,0.476],[0.363,-0.766,-0.934],0.119,0.113,"under"],
+      ["Frontalis",[0.354,0.655,0.33],[0.463,0.426,-0.57],0.164,0.133,"temporal"],
+      ["Brow elevator",[0.558,0.531,-0.172],[0.487,0.387,-0.774],0.075,0.089,"nasal"],
+      ["Auricular base",[0.479,0.528,0.46],[0.691,0.513,-0.025],0.184,0.13,"auricular"],
+      ["Mylohyoid",[0.246,-0.607,-0.13],[0.177,-0.697,-1.368],0.228,0.13,"under"]
+    ]
+ },
+ "viscera": {
+   "segments": [20,12], "pulse":1.67, "beat":0.059, "breath":0.047, "slide":0.027,
+   "passages":17,"coils":8,"folds":9,"intestine":0.157,"hue":"#c18767","loop":"#cd8566","outer":"#ab5c46",
+   "organs":[
+     ["Brain","head",0.0,0.112,0.142,0.456,0.423,0.439,"#e1a27c",6],
+     ["Cerebellum","head",0,-0.094,0.541,0.351,0.286,0.16,"#d88771",1],
+     ["Heart","chest",-0.07,-0.278,0.24,0.422,0.407,0.378,"#a43135",5],
+     ["Left lung","chest",-0.421,0.188,0.13,0.323,0.47,0.629,"#c57474",6],
+     ["Right lung","chest",0.425,0.149,0.135,0.336,0.508,0.644,"#d98178",7],
+     ["Left caudal lobe","chest",-0.353,0.106,0.583,0.344,0.453,0.322,"#bf635d",4],
+     ["Right caudal lobe","chest",0.345,0.093,0.602,0.376,0.449,0.321,"#c76a69",4],
+     ["Liver","middle",0.122,-0.239,-0.139,0.696,0.453,0.268,"#7e302a",18],
+     ["Left hepatic lobe","middle",-0.441,-0.269,-0.154,0.244,0.407,0.268,"#913531",6],
+     ["Stomach","middle",-0.291,-0.121,0.247,0.441,0.393,0.365,"#cf9172",9],
+     ["Spleen","middle",-0.668,-0.206,0.407,0.111,0.228,0.326,"#7f3546",3],
+     ["Pancreas","middle",0.366,0.037,0.282,0.317,0.107,0.194,"#dda55c",2],
+     ["Right kidney","waist",0.407,0.421,-0.296,0.223,0.261,0.205,"#963c34",3],
+     ["Left kidney","waist",-0.449,0.342,-0.047,0.239,0.26,0.196,"#993932",3],
+     ["Bladder","pelvis",0,-0.379,-0.184,0.284,0.302,0.213,"#d0a573",3]
+   ],
+   "mass":{"gut":20,"vessels":1.8,"airway":0.7,"throat":1.25},
+   "digestive":["Stomach","Bowel","Bladder"],
+   "trachea":"#c99f7f","artery":"#b03d39","vein":"#585982","diaphragm":"#aa5349"
+ },
+ "mass":{
+    "stride":3,"radius":0.026,"shaft":0.004,"dot":0.016,"halo":0.054,"ring":0.037,
+    "segments":[20,12],"ringSteps":36,"highlight":"#ffe7a4","vertical":"#ffb052","trace":"#8ee1d4",
+    "reserve":0.008,"trail":0.18,"share":0.31,"min":0.1,"max":3,"bodyTransfer":0.076,
+    "support":0.9,"opacity":0.28,"fatShift":0.36,"furHeight":0.38,"moment":0.694
+ }
+}

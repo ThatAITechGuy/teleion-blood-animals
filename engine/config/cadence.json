@@ -1,0 +1,11 @@
+{
+  "profile":"fox","first":646,"last":804,"trainingThrough":709,"developmentThrough":740,
+  "image":{"width":1920,"height":1080,"framesPerSample":2,
+    "sha256":"52106ad562019afa22c034f2a49d6aec7283190dd119e007ad641f9488554f9a",
+    "shifts":[-3,-2,-1,0,1,2,3],"probe":[320,180],"maxDifference":4.8,"sampleRate":[60000,1001]},
+  "fit":{"template":[652,666],"intervals":4,"radius":5,"imageWeight":0.5,
+    "correctionStart":0.22,"correctionEnd":0.78,"minRate":0.6,"maxRate":1.45,
+    "digits":6,"minContrast":0.1,"result":"cadence.json"},
+  "review":{"baseline":"fixed","candidate":"traced","comparison":"cadence","marks":"continuation.csv",
+    "window":[742,804],"spacing":2}
+}

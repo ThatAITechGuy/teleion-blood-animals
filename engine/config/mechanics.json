@@ -1,0 +1,380 @@
+{
+ "recovery": {
+  "enter": 0.03,
+  "fold": 0.34,
+  "reach": 0.55,
+  "land": 0.91,
+  "tuck": 0.635,
+  "open": 0.325,
+  "unfold": [
+   0.08,
+   0.76
+  ],
+  "elbow": 1.205,
+  "lift": 0.168,
+  "ease": 0.012,
+  "from": 0.35,
+  "to": 1.625,
+  "cushion": {
+   "begin": 1.59,
+   "full": 1.28,
+   "near": [
+    0.65,
+    1.98
+   ],
+   "edge": [
+    0.95,
+    2.24
+   ],
+   "influence": [
+    0.025,
+    0.33
+   ],
+   "padding": 0.56,
+   "cap": 0.78,
+   "soft": 0.14,
+   "pin": 0.24
+  }
+ },
+ "extension": {
+  "fore": {
+   "glide": 0.119,
+   "sink": 0.033,
+   "arc": 0.3,
+   "reserve": 0.012,
+   "angle": 0.55
+  },
+  "hind": {
+   "glide": 0.022,
+   "sink": 0.009,
+   "arc": 0.37,
+   "reserve": 0.01,
+   "angle": 0.79
+  },
+  "edge": 0.041,
+  "fade": 0.17,
+  "release": {
+   "start": 0.47,
+   "end": 0.725,
+   "pitch": 1.002,
+   "counter": 0.38,
+   "endSwing": 0.52
+  },
+  "fold": {
+   "start": 0.028,
+   "full": 0.342,
+   "leave": 0.501,
+   "end": 0.882,
+   "pitch": 2.044
+  }
+ },
+ "stance": {
+  "fox": {
+   "fore": {
+    "anchor": 0.099,
+    "step": 0.023,
+    "lever": 0.131,
+    "shoulder": -0.019
+   },
+   "hind": {
+    "anchor": 0.108,
+    "step": -0.028,
+    "lever": 0.146,
+    "shoulder": -0.008
+   },
+   "height": 0.044,
+   "alert": 0.151,
+   "retract": 0.033,
+   "brush": [
+    -0.901,
+    -0.842,
+    -0.709,
+    -0.542,
+    -0.482,
+    -0.208
+   ],
+   "relax": 0.41,
+   "resting": 0.54,
+   "reach": 0.884
+  }
+ },
+ "paw": {
+  "landing": 0.177,
+  "settle": 0.192,
+  "release": 0.713,
+  "pushOff": 0.57,
+  "earlySwing": 0.205,
+  "lateSwing": 0.821,
+  "unroll": 0.605,
+  "toeLift": 0.262,
+  "foreFold": 1.139,
+  "hindFold": 0.997,
+  "jumpFore": 0.91,
+  "jumpHind": 0.683,
+  "walkScale": 0.91,
+  "fastScale": 1.11,
+  "pressurePower": 0.794,
+  "forePressure": 1.05,
+  "hindPressure": 0.97,
+  "restPressure": 0.57,
+  "landingPressure": 0.41,
+  "hingeReach": 0.547,
+  "hingeHeight": -0.327,
+  "hingeSoft": 0.198,
+  "toeCounter": 0.742,
+  "toeCurl": 0.194,
+  "toeSpread": 0.14,
+  "toeSqueeze": 0.058,
+  "digitRise": 0.053,
+  "compression": 0.143,
+  "pivotToe": 1.087,
+  "pivotRear": 0.62,
+  "knuckle": 0.542,
+  "phalanx": 0.937,
+  "tip": 1.183,
+  "clawReach": 1.261,
+  "soleBand": 0.71,
+  "rootStart": 0.271,
+  "rootEnd": 0.698,
+  "heelLock": 0.799,
+  "heelFade": 1.586,
+  "foldTension": 0.143,
+  "replayBlend": 0.623,
+  "replaySlope": 0.094,
+  "rocker": {
+   "bear": {
+    "front": 0.98,
+    "rear": 0.365
+   }
+  },
+  "styles": {
+   "fox": 1.0,
+   "dog": 0.94,
+   "cat": 0.97,
+   "bear": 0.71,
+   "squirrel": 0.87,
+   "otter": 0.53,
+   "capybara": 0.72,
+   "wolf": 0.94,
+   "hare": 0.87,
+   "cheetah": 0.97,
+   "polarbear": 0.71
+  }
+ },
+ "compliance": {
+  "amplitude": 1.0,
+  "limit": 1.5,
+  "axial": [
+   0.00075,
+   0.00091,
+   0.00056
+  ],
+  "bow": [
+   0.0012,
+   0.0015,
+   0.00078
+  ],
+  "joint": [
+   0.0027,
+   0.0036,
+   0.0024
+  ],
+  "recovery": 0.12,
+  "restingGap": 0.021,
+  "capsule": 0.136,
+  "bandSpring": 0.31,
+  "tendonGain": 0.106,
+  "tensionScale": 0.83,
+  "rate": 0.735,
+  "peak": 1.15,
+  "species": {
+   "fox": 1.0,
+   "dog": 0.93,
+   "cat": 1.04,
+   "bear": 0.83,
+   "squirrel": 1.12,
+   "otter": 1.08,
+   "capybara": 0.92,
+   "wolf": 0.93,
+   "hare": 1.12,
+   "cheetah": 1.04,
+   "polarbear": 0.83
+  }
+ },
+ "equilibrium": {
+  "base": 0.56,
+  "pitch": 0.142,
+  "balance": 0.67,
+  "sway": 0.087,
+  "minShare": 0.31,
+  "maxShare": 0.79,
+  "gain": 1.35,
+  "minLoad": 0.02,
+  "tissues": [
+   "bone",
+   "ligament",
+   "muscle",
+   "fat",
+   "skin",
+   "fur",
+   "organs"
+  ],
+  "profiles": {
+   "fox": [
+    12,
+    3,
+    44,
+    11,
+    8,
+    2,
+    20
+   ],
+   "dog": [
+    13,
+    3,
+    43,
+    13,
+    7,
+    2,
+    19
+   ],
+   "cat": [
+    11,
+    3,
+    46,
+    11,
+    8,
+    2,
+    19
+   ],
+   "bear": [
+    12,
+    3,
+    36,
+    22,
+    7,
+    2,
+    18
+   ],
+   "squirrel": [
+    11,
+    3,
+    42,
+    11,
+    8,
+    3,
+    22
+   ],
+   "otter": [
+    12,
+    3,
+    45,
+    12,
+    7,
+    2,
+    19
+   ],
+   "capybara": [
+    12,
+    3,
+    38,
+    16,
+    8,
+    1,
+    22
+   ],
+   "wolf": [
+    13,
+    3,
+    43,
+    13,
+    7,
+    2,
+    19
+   ],
+   "hare": [
+    11,
+    3,
+    42,
+    11,
+    8,
+    3,
+    22
+   ],
+   "cheetah": [
+    11,
+    3,
+    46,
+    11,
+    8,
+    2,
+    19
+   ],
+   "polarbear": [
+    12,
+    3,
+    36,
+    22,
+    7,
+    2,
+    18
+   ]
+  }
+ },
+ "sole": {
+  "pad": "#47302e",
+  "claw": "#392e29",
+  "roughness": 0.58,
+  "polish": 0.36,
+  "chart": 1.64,
+  "width": 12,
+  "height": 8,
+  "taper": 0.74,
+  "curvature": 0.42,
+  "slope": 0.58,
+  "lobe": 0.18,
+  "flat": 0.19,
+  "ball": 0.217,
+  "breadth": 0.72,
+  "thick": 0.242,
+  "heel": 0.337,
+  "place": 0.952,
+  "widthRatio": 0.474,
+  "depth": 0.167,
+  "stretch": 0.172,
+  "minClaw": 0.0031,
+  "knuckle": 0.351,
+  "clawWidth": 0.203,
+  "clawHeight": 0.527,
+  "length": 1.184,
+  "expose": 0.192,
+  "seat": 0.099
+ },
+ "anatomical": {
+  "limitStart": 0.54,
+  "limitEnd": 0.85,
+  "radius": 0.46,
+  "ease": 0.19
+ },
+ "projection": {
+  "enter": 0.93,
+  "leave": 1.134,
+  "limit": 36,
+  "minimum": 0.496,
+  "maximum": 1.367,
+  "relax": 0.453,
+  "lengthPasses": 6,
+  "areaPasses": 15,
+  "residualPasses": 112,
+  "repairBelow": 0.061,
+  "activeBelow": 0.354,
+  "correction": 0.892,
+  "target": 0.162,
+  "strideScale": {
+   "squirrel": 0.91
+  },
+  "clearanceScale": {
+   "squirrel": 0.71
+  }
+ }
+}

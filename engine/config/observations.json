@@ -1,0 +1,394 @@
+{
+  "repository": "amathislab/Prompting-MammAlps",
+  "revision": "04d96ea01312aab5727a39491ef1d736f1df2728",
+  "source": "https://huggingface.co/datasets/amathislab/Prompting-MammAlps",
+  "all_indexed": 2865,
+  "selection": "All sequences with at least one fox detection",
+  "files": [
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C1/S2_C1_F553_V0079.json",
+      "video": "videos/train/S2/C1/S2_C1_F553_V0079.mp4",
+      "sha": "9cb5716e72b89f6ac08c5c2280451caea943a898",
+      "video_hash": "92c660b0364d64804674f1a6dd022838fcb6665faaf09df5ae43b15d0a666274",
+      "bytes": 12650461,
+      "fps": 30.0,
+      "duration": 9.5,
+      "frames": 285,
+      "species": {
+        "fox": 245
+      },
+      "actions": {
+        "walking": 112,
+        "standing_head_down": 27,
+        "trotting_or_running": 106
+      },
+      "foxes": 1,
+      "annotation_hash": "546df38666adfa32664c6b6b69f71fcd4a674edd9b7846c6037c5f31142de6f2",
+      "group": "S2_F553"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C2/S2_C2_F446_V0016.json",
+      "video": "videos/train/S2/C2/S2_C2_F446_V0016.mp4",
+      "sha": "b418830cbfb51c0e204b476ffe66cde82ee42898",
+      "video_hash": "9a6272ba4bd620f9869f26fb9adc4148f16fd4c18abf98a4cf7ca3e1f910e1fe",
+      "bytes": 9227629,
+      "fps": 30.0,
+      "duration": 6.167,
+      "frames": 185,
+      "species": {
+        "fox": 170
+      },
+      "actions": {
+        "standing_head_up": 79,
+        "walking": 51,
+        "trotting_or_running": 40
+      },
+      "foxes": 1,
+      "annotation_hash": "fb0635773f6266d9d8f8a84c46cc7d13e1f4e896f9bb1daaec1452e8e71d5193",
+      "group": "S2_F446"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C2/S2_C2_F447_V0017.json",
+      "video": "videos/train/S2/C2/S2_C2_F447_V0017.mp4",
+      "sha": "bf63499d2c68acce399c73d46c76464d583a32d2",
+      "video_hash": "66a341ee60d30a8ee54ca1e3a081d71eed67644e9f5fe6abd9012f44d10ef905",
+      "bytes": 30178354,
+      "fps": 30.0,
+      "duration": 20.833,
+      "frames": 615,
+      "species": {
+        "fox": 605
+      },
+      "actions": {
+        "walking": 380,
+        "standing_head_up": 225
+      },
+      "foxes": 1,
+      "annotation_hash": "eaae9dd46bdfeee57bbaab5e47dbcb9c0a7ee4116a037a65f951c5c846264fd7",
+      "group": "S2_F447"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C2/S2_C2_F532_V0063.json",
+      "video": "videos/train/S2/C2/S2_C2_F532_V0063.mp4",
+      "sha": "537234d1016b232c70b7f49fcab6e9b3e2ea3020",
+      "video_hash": "ea1deea4f06ad35dadd985ecf0a8072a8f4394dd9f3add3f959fd6ded309b21b",
+      "bytes": 26537306,
+      "fps": 30.0,
+      "duration": 17.833,
+      "frames": 535,
+      "species": {
+        "fox": 112
+      },
+      "actions": {
+        "trotting_or_running": 112
+      },
+      "foxes": 1,
+      "annotation_hash": "7d245bf3ddb62ea47d97a20dedbac3f260023f597fdcbccb55646159fc9a51a5",
+      "group": "S2_F532"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C2/S2_C2_F533_V0064.json",
+      "video": "videos/train/S2/C2/S2_C2_F533_V0064.mp4",
+      "sha": "a2590bcf77280bb7817b87368e555fe3d8ee6919",
+      "video_hash": "7a09e67366def1d4d45b2553b53173d21b7707d01fe3c8ba667d2cf5bb0814c7",
+      "bytes": 4583773,
+      "fps": 30.0,
+      "duration": 3.0,
+      "frames": 90,
+      "species": {
+        "fox": 79
+      },
+      "actions": {
+        "trotting_or_running": 79
+      },
+      "foxes": 1,
+      "annotation_hash": "911a5ee2bb2cf7111bb0dcff22ef6d7b9268f1076864691dc1616faf17abc6da",
+      "group": "S2_F533"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C2/S2_C2_F558_V0076.json",
+      "video": "videos/train/S2/C2/S2_C2_F558_V0076.mp4",
+      "sha": "7ecca873903719d0701700e553d907228e51cbfc",
+      "video_hash": "0eac0b06dd83aa5b4ec78aa5e9e814b149d73995a6bf0046fc3e58e7f536f7cb",
+      "bytes": 8434745,
+      "fps": 30.0,
+      "duration": 5.667,
+      "frames": 170,
+      "species": {
+        "fox": 156
+      },
+      "actions": {
+        "standing_head_up": 59,
+        "walking": 97
+      },
+      "foxes": 1,
+      "annotation_hash": "d604894d90e72f6cabe30a48f473f2f99cfbcbc3d6d0f0103665cf1422ed3279",
+      "group": "S2_F558"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C2/S2_C2_F582_V0091.json",
+      "video": "videos/train/S2/C2/S2_C2_F582_V0091.mp4",
+      "sha": "9d5b03059b6b50bb8fcf839864f1fb48efb8e5c0",
+      "video_hash": "e7528d8a0acce201e74d74939bb47d23e05ea3cd0f59ae0b4f6802b6b3106ac1",
+      "bytes": 28797587,
+      "fps": 30.0,
+      "duration": 18.833,
+      "frames": 565,
+      "species": {
+        "fox": 555
+      },
+      "actions": {
+        "walking": 174,
+        "standing_head_down": 58,
+        "standing_head_up": 263,
+        "trotting_or_running": 60
+      },
+      "foxes": 1,
+      "annotation_hash": "8dc9036110446533071744bc6a2cd854c8133151b351e939149648e1c30bec6c",
+      "group": "S2_F582"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C3/S2_C3_E324_V0092.json",
+      "video": "videos/train/S2/C3/S2_C3_E324_V0092.mp4",
+      "sha": "9bc7b05af64e0d886e519a4ce8b39da34ea705eb",
+      "video_hash": "2e1f4f14f267a48e4f82ae91fb12273c3b89fc4eb68841cb04550b2f16674dc5",
+      "bytes": 1657730,
+      "fps": 30.0,
+      "duration": 3.833,
+      "frames": 130,
+      "species": {
+        "fox": 118
+      },
+      "actions": {
+        "standing_head_up": 88,
+        "trotting_or_running": 30
+      },
+      "foxes": 1,
+      "annotation_hash": "b9259537163ef361db851469bd53ea33f8c0cdeb8d452a54814de5cf5540c1c1",
+      "group": "S2_E324"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C3/S2_C3_E327_V0095.json",
+      "video": "videos/train/S2/C3/S2_C3_E327_V0095.mp4",
+      "sha": "bf97a4b75e8972d19b0ca564060b91d2d766d8e7",
+      "video_hash": "73eca8c6c4d1e9fa9f8d5041c33c32e522121200373e3549660e46dc1b609f47",
+      "bytes": 5502777,
+      "fps": 30.0,
+      "duration": 13.667,
+      "frames": 425,
+      "species": {
+        "fox": 415
+      },
+      "actions": {
+        "standing_head_up": 186,
+        "walking": 229
+      },
+      "foxes": 1,
+      "annotation_hash": "b08a505dd1ebbf8cbe773d790c6125af10c87be2fa104c3919fd56d986f0a92a",
+      "group": "S2_E327"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C3/S2_C3_F446_V0006.json",
+      "video": "videos/train/S2/C3/S2_C3_F446_V0006.mp4",
+      "sha": "e495bbed72bf2447bccab39fc9d9c976def18e83",
+      "video_hash": "899488632d2e92eb0960c7e1268e021e4bd450c7ee5e8b74cc25bc5b4de981be",
+      "bytes": 10031505,
+      "fps": 30.0,
+      "duration": 6.333,
+      "frames": 190,
+      "species": {
+        "fox": 189
+      },
+      "actions": {
+        "standing_head_up": 76,
+        "walking": 42,
+        "trotting_or_running": 71
+      },
+      "foxes": 1,
+      "annotation_hash": "f1b6472222cef3359d172465221a181eb48a8a8992064f1b064578e8dd65b908",
+      "group": "S2_F446"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C3/S2_C3_F447_V0007.json",
+      "video": "videos/train/S2/C3/S2_C3_F447_V0007.mp4",
+      "sha": "2f767e481e52e70d66fbe989bc205a087c55c8b4",
+      "video_hash": "d89d306618f0c6bc66ec8cfc2902259e2aa506b1753d91fc2a3c8c04f5e2247f",
+      "bytes": 29941443,
+      "fps": 30.0,
+      "duration": 19.333,
+      "frames": 580,
+      "species": {
+        "fox": 566
+      },
+      "actions": {
+        "walking": 474,
+        "standing_head_up": 92
+      },
+      "foxes": 1,
+      "annotation_hash": "93163ca7d166c3c87b172e9bbbb6189e0639b5eec64bab8cc036723326f65441",
+      "group": "S2_F447"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C3/S2_C3_F509_V0083.json",
+      "video": "videos/train/S2/C3/S2_C3_F509_V0083.mp4",
+      "sha": "76903074b21067c011479fc4b109de93e4772e27",
+      "video_hash": "926efea7e18a9369509f518d8ea1aa7aa698e0db72c29f7687752b6fa2175c00",
+      "bytes": 10027716,
+      "fps": 30.0,
+      "duration": 8.667,
+      "frames": 260,
+      "species": {
+        "fox": 242
+      },
+      "actions": {
+        "trotting_or_running": 153,
+        "walking": 89
+      },
+      "foxes": 1,
+      "annotation_hash": "2f117e7fbad2f72eb519a4a4b3520d77857c952eceeed899fce550ef36e12131",
+      "group": "S2_F509"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C3/S2_C3_F558_V0110.json",
+      "video": "videos/train/S2/C3/S2_C3_F558_V0110.mp4",
+      "sha": "67a2e4af2648e18f1db6c5379f55e16125a61cbb",
+      "video_hash": "82d5d44fea9f0ec373c732c658f08256f1a9a804a03bda28a36d4a26bf957d78",
+      "bytes": 1711411,
+      "fps": 30.0,
+      "duration": 1.333,
+      "frames": 40,
+      "species": {
+        "fox": 26
+      },
+      "actions": {
+        "trotting_or_running": 26
+      },
+      "foxes": 1,
+      "annotation_hash": "bd32ba7eefd8224dd3034d9f49a35cce1cd1330dd3792af28647567bc1d87813",
+      "group": "S2_F558"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C3/S2_C3_F582_V0124.json",
+      "video": "videos/train/S2/C3/S2_C3_F582_V0124.mp4",
+      "sha": "e86e08f77255f5f85c274765991dd494322bddfb",
+      "video_hash": "c217810b388c7d5b1798c2bb5901b5595d0dc3e0c13cca21416187eeb5b31de8",
+      "bytes": 12375092,
+      "fps": 30.0,
+      "duration": 7.667,
+      "frames": 230,
+      "species": {
+        "fox": 225
+      },
+      "actions": {
+        "standing_head_up": 182,
+        "walking": 10,
+        "trotting_or_running": 33
+      },
+      "foxes": 1,
+      "annotation_hash": "332424847fc6dc82b7be97c84bab75033f650ebd0ca52a299a7316830e56c997",
+      "group": "S2_F582"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C3/S2_C3_F582_V0125.json",
+      "video": "videos/train/S2/C3/S2_C3_F582_V0125.mp4",
+      "sha": "f8ef481003ec166208051ca25a5135d95d3702ef",
+      "video_hash": "6101d00f5acd4ce8a321b65880e582f0733054abb5574218a077009215a2219f",
+      "bytes": 22136741,
+      "fps": 30.0,
+      "duration": 20.333,
+      "frames": 610,
+      "species": {
+        "fox": 259
+      },
+      "actions": {
+        "trotting_or_running": 210,
+        "walking": 49
+      },
+      "foxes": 1,
+      "annotation_hash": "6de2f0cd54c3e073b84c087b7cec8f794b2369257465475925a85f1d89244907",
+      "group": "S2_F582"
+    },
+    {
+      "split": "train",
+      "annotation": "annotations/train/S2/C3/S2_C3_F594_V0133.json",
+      "video": "videos/train/S2/C3/S2_C3_F594_V0133.mp4",
+      "sha": "667da1285581a4e34358fc9441e56d31cedcda78",
+      "video_hash": "bbc635bf7f9abff33327e40dfedc8ff3334cbbbacff1080035d4f4ba556ea8a4",
+      "bytes": 16626523,
+      "fps": 30.0,
+      "duration": 15.333,
+      "frames": 460,
+      "species": {
+        "fox": 460
+      },
+      "actions": {
+        "walking": 99,
+        "standing_head_up": 114,
+        "trotting_or_running": 247
+      },
+      "foxes": 1,
+      "annotation_hash": "de079388a412307c981424bd7285d0745c57e0cc74d44b692d9455e88444ab9f",
+      "group": "S2_F594"
+    },
+    {
+      "split": "test",
+      "annotation": "annotations/test/S2/C3/S2_C3_E385_V0126.json",
+      "video": "videos/test/S2/C3/S2_C3_E385_V0126.mp4",
+      "sha": "65e125743569f3480b9c72d8b01d3a2ba19fc58d",
+      "video_hash": "d3b80bf1b6d26e92275433508d35f742151710f2ed260a50223e472f0fc03ed6",
+      "bytes": 7739344,
+      "fps": 30.0,
+      "duration": 19.833,
+      "frames": 610,
+      "species": {
+        "fox": 605
+      },
+      "actions": {
+        "standing_head_up": 65,
+        "walking": 305,
+        "unknown": 142,
+        "trotting_or_running": 93
+      },
+      "foxes": 1,
+      "annotation_hash": "4ad69a3c24cb9b18de46973b9407a0fb5d1dc4a1751fc45974546f4404cfd207",
+      "group": "S2_E385"
+    },
+    {
+      "split": "test",
+      "annotation": "annotations/test/S2/C3/S2_C3_F464_V0034.json",
+      "video": "videos/test/S2/C3/S2_C3_F464_V0034.mp4",
+      "sha": "bce48bbe96d63660a4722e4369f3971f4400dfe3",
+      "video_hash": "99aa18a711bada2ff3d74dca4866fda8a270f6e0dfcfc696e8971456ea150801",
+      "bytes": 26378583,
+      "fps": 30.0,
+      "duration": 20.833,
+      "frames": 615,
+      "species": {
+        "fox": 611
+      },
+      "actions": {
+        "standing_head_up": 231,
+        "walking": 343,
+        "trotting_or_running": 37
+      },
+      "foxes": 1,
+      "annotation_hash": "21ede20c439c78e71ae52141aab2422a3c85b4dc4f84647df9d0f50f565a10b6",
+      "group": "S2_F464"
+    }
+  ]
+}

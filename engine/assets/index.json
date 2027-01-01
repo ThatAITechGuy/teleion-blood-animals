@@ -1,0 +1,72 @@
+{
+  "fox": {
+    "vertices": 12362,
+    "faces": 24720,
+    "min_pin": 0.29615207356131945,
+    "max_pin": 0.967944,
+    "max_fat": 0.038620877997777116,
+    "drivers": 61,
+    "sha256": "51e75741e6e5c189247283eee6cede6a530059710437f99c0b42a58e7c2183a9",
+    "source": "dbed55e8d57cf8b5556afac304b3387e4e5e412e335e340096aa5cf56f20851d"
+  },
+  "dog": {
+    "vertices": 12362,
+    "faces": 24720,
+    "min_pin": 0.2961687390067419,
+    "max_pin": 0.967944,
+    "max_fat": 0.03862003089084504,
+    "drivers": 61,
+    "sha256": "46145a942b6e7968ef0a17b5babdfddf58a61936c5ef1eb78d8f379e4335a65c",
+    "source": "92a4464c18b1ee58300794189e78a768b86a094131a228cd274aab68722b592e"
+  },
+  "cat": {
+    "vertices": 12362,
+    "faces": 24720,
+    "min_pin": 0.29614288426091173,
+    "max_pin": 0.967944,
+    "max_fat": 0.0386213450912078,
+    "drivers": 61,
+    "sha256": "9a73bcaf847eb373841eb4ddf45a8786b42111dc06565cc678c2e5068f97da2e",
+    "source": "ba32acd1cf8536b7978ba28af10aa5c652302ae7d25584e49623bd105b24b070"
+  },
+  "bear": {
+    "vertices": 12362,
+    "faces": 24720,
+    "min_pin": 0.29620485129190754,
+    "max_pin": 0.967944,
+    "max_fat": 0.03861819529831683,
+    "drivers": 41,
+    "sha256": "290b74a666268997ec4d7d6ad71d732b426f44a24fe7b7c22eda21474164f2ba",
+    "source": "3a5608e7f3de6b2b86ea54aaf479a6cb09b32bbc0d071b284cf6009a20ac4e0c"
+  },
+  "squirrel": {
+    "vertices": 12362,
+    "faces": 24720,
+    "min_pin": 0.2970443004670479,
+    "max_pin": 0.967944,
+    "max_fat": 0.03857552597881417,
+    "drivers": 61,
+    "sha256": "4e2bac37cdb856d87579d09495f07d2ee25b7d214f180a76da5ff551633970ec",
+    "source": "589b36849943186e23ef09ea9d09d32dfdd7469cbd92a0beffc70ecbeefdba96"
+  },
+  "otter": {
+    "vertices": 12362,
+    "faces": 24720,
+    "min_pin": 0.2961649824413616,
+    "max_pin": 0.967944,
+    "max_fat": 0.03862022183759106,
+    "drivers": 61,
+    "sha256": "7eed8bdbb4f0775f49f2b6869c46ebc29aa58427f4717f676b83fe2224b3746c",
+    "source": "275dd827a7b75db3b7f3ed951495126a2ccf44b4927849d74a4aea528df64068"
+  },
+  "capybara": {
+    "vertices": 12362,
+    "faces": 24720,
+    "min_pin": 0.29613726151821196,
+    "max_pin": 0.967944,
+    "max_fat": 0.038621630896009146,
+    "drivers": 36,
+    "sha256": "de33d4929f135597aba4063b8c86088351710a6717b344744516d9434de0365e",
+    "source": "5eafdb2215a3e90bde0a5f9de9b6c8cbff44bd1a027b6f1bb81ae48359f92bf4"
+  }
+}

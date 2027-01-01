@@ -1,0 +1,19 @@
+{
+ "profile":"fox","leg":2,"back":[0,1.038,0.383],"driver":"axis7","samples":64,"digits":7,
+ "regression":{"bands":[1,2,3,4],"penalty":[0.05,0.2,0.8,3.2],"power":2,"tolerance":1e-9},
+ "gain":{"delay":0.07,"swing":0.74,"body":0.83,"bend":0.85,"height":0.75,"anchor":0.06},
+ "tune":{
+    "delay":[0,0.038,0.076,0.114],"anchor":[-0.045,0,0.045,0.09],
+    "swing":[0.38,0.7,0.94],"body":[0.45,0.72,1.0],"bend":[0.62,0.84,1],"height":[0.4,0.8],
+    "metricWeights":{"extension":1,"hockDrop":1,"bend":0.0025,"tilt":0.0045,
+       "noseDrop":0.5,"wristDrop":0.35,"reach":0.5,"angle":0.001},
+    "speedCost":0.03,"verticalCost":0.7,"changeCost":0.0015,"shortlist":32,
+    "speedLimit":10.0,"lowerLimit":-0.045,"checkHz":240,"cycles":2
+ },
+ "refinement":{
+    "delay":[-0.072,-0.048,-0.024,0,0.024],"anchor":[0.085,0.115,0.145,0.175,0.205],
+    "swing":[0.86,1],"body":[0.58,0.72,0.86],"bend":[0.93,1],"height":[0.8,1]
+ },
+ "limit":{"shift":0.287,"angle":1.12,"clearance":0.013,"height":0.136,
+    "neck":0.86,"maxPitch":0.21,"blend":0.29,"skinGap":0.014,"hipReach":0.052}
+}

@@ -1,0 +1,108 @@
+/// The functions a page calls. Lengths in metres, seconds, radians. An animal faces -Z.
+namespace animals
+
+pub const JOINTS: u64 = 29
+/// Values written by `animal_tick`: a rest-to-now matrix per joint, then place, heading and feet.
+pub const OUT: u64 = JOINTS * 16 + 24
+
+pub struct Animal {
+    beast: anim.Beast
+    walker: anim.BeastWalker
+    pose: Vec<anim.Xf>
+    world: Vec<anim.Xf>
+    /// Square of ground heights, `side` by `side`, `wide` metres across, centred on 0.
+    ground: Vec<f32>
+    side: u64
+    wide: f32
+}
+
+fn vec3(v: [f32], i: u64) -> math.Vec3 { math.Vec3 { x: v[i], y: v[i + 1], z: v[i + 2] } }
+/// Ground height at a place, smooth between the samples and level beyond the edge.
+fn height(g: [f32], side: u64, wide: f32, x: f32, z: f32) -> f32 {
+    if side < 2 { return 0.0 }
+    let most = (side - 1).to_f32()
+    let u = ((x / wide + 0.5) * most).clamp(0.0, most - 0.001)
+    let v = ((z / wide + 0.5) * most).clamp(0.0, most - 0.001)
+    let (i, j) = (u.to_u64(), v.to_u64())
+    let (a, b) = (u - i.to_f32(), v - j.to_f32())
+    let k = j * side + i
+    (g[k] * (1.0 - a) + g[k + 1] * a) * (1.0 - b) + (g[k + side] * (1.0 - a) + g[k + side + 1] * a) * b
+}
+
+/// 62 numbers: 4 legs of 4 joints, neck, head, start of the tail, length of the tail, share of the reach a stride may use, how far the body hangs, how far feet roll onto their toes, how far they fold in the air. `gait` as in `anim.Gaits.of`. Gives 0 if they make no sense.
+@export("animal_new")
+pub fn animal_new(v: [f32], gait: u32) -> u64 {
+    if v.len() != 62 { return 0 }
+    for x in v { if !x.is_finite() || x.abs() > 50.0 { return 0 } }
+    if v[1] <= 0.01 { return 0 }
+    let limbs: [[math.Vec3; 4]; 4] = [[math.Vec3.ZERO; 4]; 4]
+    for i in 0..4u64 { for k in 0..4u64 { limbs[i][k] = vec3(v, (i * 4 + k) * 3) } }
+    let beast = anim.Beast.fitted(limbs, vec3(v, 48), vec3(v, 51), vec3(v, 54), v[57], anim.Gaits.of(gait), v[58].clamp(0.3, 1.0), v[59].clamp(0.0, 1.0), v[60].clamp(0.0, 1.0), v[61].clamp(0.0, 2.5))
+    if beast.body.rig.len() != JOINTS { return 0 }
+    let pose = beast.body.rig.rest.clone()
+    let world = beast.body.rig.world.clone()
+    match std.hot.try_box_new(Animal { beast, walker: anim.BeastWalker {}, pose, world, ground: [], side: 0, wide: 1.0 }) {
+        .Ok(h) => h
+        .Err(_) => 0
+    }
+}
+@export("animal_free")
+pub fn animal_free(h: u64) -> u32 { if std.hot.try_box_into_inner<Animal>(h) is .Some(_) { 1 } else { 0 } }
+
+@export("animal_ground")
+pub fn animal_ground(h: u64, v: [f32], side: u32, wide: f32) -> u32 {
+    let n = side.to_u64()
+    if n < 2 || n > 2048 || v.len() != n * n || !(wide > 0.0) { return 0 }
+    for x in v { if !x.is_finite() { return 0 } }
+    let own: Vec<f32> = [x for x in v]
+    if std.hot.try_with_box_mut<Animal, bool>(h, { mut a => a.ground = own.clone(); a.side = n; a.wide = wide; a.walker.reset(); true }) is .Some(_) { 1 } else { 0 }
+}
+/// Puts it somewhere at once.
+@export("animal_place")
+pub fn animal_place(h: u64, x: f32, z: f32, yaw: f32) -> u32 {
+    if std.hot.try_with_box_mut<Animal, bool>(h, { mut a => a.walker = anim.BeastWalker { at: math.Vec3 { x, y: 0.0, z }, yaw }; true }) is .Some(_) { 1 } else { 0 }
+}
+/// Moves by `dt` towards the speed and turn asked for.
+@export("animal_tick")
+pub fn animal_tick(h: u64, forward: f32, turn: f32, dt: f32, mut out: [f32]) -> u32 {
+    if out.len() < OUT || !forward.is_finite() || !turn.is_finite() || !(dt > 0.0) || dt > 0.1 { return 0 }
+    let done = std.hot.try_with_box_mut<Animal, bool>(h, { mut a =>
+        let (side, wide) = (a.side, a.wide)
+        let g = std.mem.take(mut a.ground)
+        a.walker.tick(a.beast, anim.Move { forward, turn }, dt, mut a.pose, mut a.world) { x, z => height(g, side, wide, x, z) }
+        a.ground = g
+        let r = a.beast.body.rig
+        for i in 0..JOINTS {
+            let m = a.world[i].mul(r.world[i].inverse()).to_mat4()
+            let columns: [math.Vec4; 4] = [m.x_axis, m.y_axis, m.z_axis, m.w_axis]
+            for c in 0..4u64 {
+                let v = columns[c]
+                let e = i * 16 + c * 4
+                out[e] = v.x
+                out[e + 1] = v.y
+                out[e + 2] = v.z
+                out[e + 3] = v.w
+            }
+        }
+        let w = a.walker
+        let e = JOINTS * 16
+        out[e] = w.at.x
+        out[e + 1] = w.at.y
+        out[e + 2] = w.at.z
+        out[e + 3] = w.yaw
+        out[e + 4] = w.contacts.to_f32()
+        out[e + 5] = w.landed.to_f32()
+        out[e + 6] = w.gait.to_f32()
+        out[e + 7] = w.phase
+        out[e + 8] = w.go.forward
+        out[e + 9] = w.go.turn
+        let p = w.paws()
+        for i in 0..4u64 {
+            out[e + 12 + i * 3] = p[i].x
+            out[e + 13 + i * 3] = p[i].y
+            out[e + 14 + i * 3] = p[i].z
+        }
+        true
+    })
+    if done is .Some(_) { 1 } else { 0 }
+}

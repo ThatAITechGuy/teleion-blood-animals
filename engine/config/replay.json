@@ -1,0 +1,22 @@
+{
+  "capture": {
+    "take": "dog_quad_walkrun_007.bvh", "split":"test",
+    "source": "https://github.com/Tencent-RoboticsX/lifelike-agility-and-play#motion-capture-data",
+    "profile":"dog", "action":"trot", "quantile":0.065,
+    "rest":[0.235,0.235,0.12,0.12], "contact":0.046, "lift":0.8,
+    "attenuation":0.62, "shift":0.355, "minSpeed":0.14, "maxSpeed":3.95,
+    "rootGain":0.64, "verticalGain":0.28, "verticalLimit":0.034
+  },
+  "activity": {
+    "profile":"fox","action":"trot","ease":0.14, "trotEnergy":0.52,
+    "labels":["Stationary","Walking","Trotting or running"]
+  },
+  "retarget": {
+    "activity": {"reach":0.356, "smooth":0.38, "curvature":1.5, "minEnergy":0.048, "clearance":1.18,
+                 "rateFloor":0.34, "minSwing":3, "minContact":2, "gap":0.004},
+    "capture": {"reach":0.345, "smooth":0.68, "curvature":0.76, "minEnergy":0.018, "minSwing":2,
+                "minContact":2, "gap":0.004},
+    "sides":2, "limit":1e-8
+  },
+  "digits":10
+}

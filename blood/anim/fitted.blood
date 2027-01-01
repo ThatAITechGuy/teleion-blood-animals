@@ -1,0 +1,81 @@
+/// Added in the Teleion fork: animals with their own measured skeleton and their own footfalls.
+/// `BeastDesc.make` builds every four-legged animal from one set of shares and one set of gaits. Here both come from the species.
+namespace anim
+
+/// When each paw lands, as a share of the stride: front left, front right, hind left, hind right.
+@derive(Copy) pub struct Gaits {
+    /// Walk, trot or pace, gallop or bound, fast gallop.
+    pub lands: [[f32; 4]; 4] = [WALK, TROT, TRANSVERSE, TRANSVERSE]
+    /// Froude numbers (speed squared over gravity and leg length) at which each gait begins. A large number means never.
+    pub trot_from: f32 = 0.35
+    pub gallop_from: f32 = 2.0
+    pub fast_from: f32 = 1.0e9
+    /// Share of the stride a foot stands in a very fast walk.
+    pub walk_fast: f32 = 0.60
+    /// Share of a leg's longest reach that a stride may use, and how far the body hangs against the first design. Full reach makes an animal crouch.
+    pub reach: f32 = 1.0
+    pub hang: f32 = 1.0
+    /// How far a foot rolls onto its toes, 1 for a horse or dog in the first design. Bears walk flat.
+    pub roll: f32 = 1.0
+    /// How far the foot folds back while it is in the air.
+    pub fold: f32 = 1.0
+}
+pub const WALK: [f32; 4] = [0.25, 0.75, 0.0, 0.5]
+pub const TROT: [f32; 4] = [0.0, 0.5, 0.5, 0.0]
+pub const PACE: [f32; 4] = [0.06, 0.56, 0.0, 0.5]
+/// The front feet follow in the same order as the hind feet.
+pub const TRANSVERSE: [f32; 4] = [0.52, 0.66, 0.0, 0.13]
+/// The front feet follow in the opposite order.
+pub const ROTARY: [f32; 4] = [0.66, 0.52, 0.0, 0.13]
+pub const HALF_BOUND: [f32; 4] = [0.46, 0.58, 0.0, 0.03]
+pub const BOUND: [f32; 4] = [0.47, 0.50, 0.0, 0.03]
+
+/// 0 trot then transverse gallop, 1 canid, 2 cat, 3 half-bound, 4 bound, 5 pace, 6 only ever walks.
+pub fn Gaits.of(kind: u32) -> Gaits {
+    match kind {
+        1 => Gaits { lands: [WALK, TROT, TRANSVERSE, ROTARY], fast_from: 5.0 }
+        2 => Gaits { lands: [WALK, TROT, ROTARY, ROTARY] }
+        3 => Gaits { lands: [WALK, HALF_BOUND, HALF_BOUND, HALF_BOUND], trot_from: 0.45, gallop_from: 0.5 }
+        4 => Gaits { lands: [WALK, BOUND, BOUND, BOUND], trot_from: 0.45, gallop_from: 0.5 }
+        5 => Gaits { lands: [WALK, PACE, TRANSVERSE, TRANSVERSE], trot_from: 0.25 }
+        6 => Gaits { lands: [WALK, WALK, WALK, WALK], trot_from: 1.0e9, gallop_from: 1.0e9, walk_fast: 0.37 }
+        _ => Gaits {}
+    }
+}
+
+/// An animal from measured joints, in metres. `limbs` holds shoulder, elbow, wrist, paw for the front left leg, then front right,
+/// hind left and hind right. There is no mesh: whoever draws it has one.
+pub fn Beast.fitted(limbs: [[math.Vec3; 4]; 4], neck: math.Vec3, head: math.Vec3, tail: math.Vec3, tail_long: f32, gaits: Gaits, reach: f32, hang: f32, roll: f32, fold: f32) -> Beast {
+    let own = gaits
+    own.reach = reach
+    own.hang = hang
+    own.roll = roll
+    own.fold = fold
+    let top = limbs[0][0].y
+    let h = top / 0.80
+    let (front, rear) = (limbs[0][0].z, limbs[2][0].z)
+    let hip = limbs[2][0].y
+    let joints: Vec<Joint> = [
+        Joint { name: "pelvis", at: v3(0.0, hip, rear) }
+        Joint { name: "back", parent: "pelvis", at: v3(0.0, (hip + top) * 0.5, (front + rear) * 0.5) }
+        Joint { name: "chest", parent: "back", at: v3(0.0, top, lerp(rear, front, 0.85)) }
+        Joint { name: "neck", parent: "chest", at: neck }
+        Joint { name: "neck2", parent: "neck", at: neck.mix(head, 0.5) }
+        Joint { name: "head", parent: "neck2", at: head }
+        Joint { name: "jaw", parent: "head", at: head.add(v3(0.0, -0.05 * h, -0.02 * h)) }
+    ]
+    for i in 1..5u32 { joints.push(Joint { name: "tail${i}", parent: if i == 1 { "pelvis" } else { "tail${i - 1}" }, at: tail.add(v3(0.0, 0.0, tail_long * 0.25 * (i - 1).to_f32())) }) }
+    joints.push(Joint { name: "ear_l", parent: "head", at: head.add(v3(-0.1 * h, 0.1 * h, 0.0)) })
+    joints.push(Joint { name: "ear_r", parent: "head", at: head.add(v3(0.1 * h, 0.1 * h, 0.0)) })
+    let legs: Vec<Leg4> = []
+    let part: [str; 4] = ["upper", "middle", "lower", "paw"]
+    let name: [str; 4] = ["fl", "fr", "hl", "hr"]
+    for i in 0..4u64 {
+        let first = joints.len().to_u32()
+        for k in 0..4u64 { joints.push(Joint { name: "${part[k]}_${name[i]}", parent: if k == 0 { if i < 2 { "chest" } else { "pelvis" } } else { "${part[k - 1]}_${name[i]}" }, at: limbs[i][k] }) }
+        legs.push(Leg4 { upper: first, middle: first + 1, lower: first + 2, foot: first + 3, home: math.Vec2 { x: limbs[i][3].x, y: -limbs[i][3].z }, side: if i % 2 == 0 { -1.0 } else { 1.0 }, front: i < 2 })
+    }
+    Beast { body: Character.new("beast", Rig.sure(joints), [], []), desc: BeastDesc { height: h, length: (rear - front) / h }, legs, gaits: own }
+}
+/// The four paws where they are now, in the world.
+pub fn BeastWalker.paws(w: BeastWalker) -> [math.Vec3; 4] { [w.legs[0].at, w.legs[1].at, w.legs[2].at, w.legs[3].at] }

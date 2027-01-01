@@ -1,0 +1,593 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Authoritative, citation-backed zoological dimensions, osteological limb ratios, Froude gait transition laws, alpha-keratin fur optics, corneal refraction, wet rhinarium micro-geometry, vascular ear SSS, and natural 1/f^beta spectral targets for all seven Fieldwork quadruped profiles.",
+  "global_physics": {
+    "gravity_m_s2": 9.80665,
+    "froude_number_formula": "Fr = v^2 / (g * L_leg)",
+    "froude_transitions": {
+      "optimal_walk_fr": 0.25,
+      "walk_to_trot_fr": 0.5,
+      "trot_to_gallop_fr_range": [2.0, 2.5],
+      "stride_length_scaling": "lambda / L_leg = 2.3 * Fr^0.30",
+      "citation": "Alexander & Jayes (1983), A dynamic similarity hypothesis for the gaits of quadrupedal mammals, Journal of Zoology 201(1):135-152"
+    },
+    "alpha_keratin_optics": {
+      "refractive_index_ior": 1.55,
+      "fresnel_f0": 0.0465,
+      "cuticle_scale_tilt_deg_range": [-7.0, -4.0],
+      "dual_lobe_r_shift_formula": "theta_R = -theta_i + 2 * alpha_cuticle",
+      "dual_lobe_trt_shift_formula": "theta_TRT = -theta_i - 1.5 * alpha_cuticle",
+      "eumelanin_absorption_rgb_m_inv": [0.419, 0.697, 1.37],
+      "pheomelanin_absorption_rgb_m_inv": [0.187, 0.4, 1.05],
+      "citations": [
+        "Marschner et al. (2003), Light Scattering from Human Hair Fibers, ACM SIGGRAPH / TOG 22(3):780-791",
+        "d'Eon et al. (2011), An Energy-Conserving Hair Reflectance Model, Eurographics Symposium on Rendering",
+        "Yan et al. (2015), Physically-Accurate Fur Reflectance: Modeling, Measurement and Rendering, ACM TOG 34(6):185"
+      ]
+    },
+    "ocular_and_corneal_optics": {
+      "corneal_stroma_ior": 1.376,
+      "precorneal_tear_film_ior": 1.337,
+      "aqueous_humor_ior": 1.336,
+      "corneal_fresnel_f0": 0.025,
+      "tear_film_fresnel_f0": 0.0208,
+      "tear_film_thickness_um": [7.0, 10.0],
+      "tear_meniscus_roughness": 0.03,
+      "citations": [
+        "Gullstrand (1909), Schematic Eye Optical Constants; Murphy et al. (1992), Canine and Feline Comparative Ocular Optics",
+        "Banks et al. (2015), Why do animal eyes have pupils of different shapes?, Science Advances 1(7):e1500391",
+        "Ollivier et al. (2004), Comparative morphology of the tapetum lucidum, Veterinary Ophthalmology 7(1):11-22"
+      ]
+    },
+    "rhinarium_optics": {
+      "epidermal_pattern": "polygonal_dermatoglyphic_cobblestone",
+      "wet_dome_roughness_range": [0.12, 0.18],
+      "inter_polygonal_groove_roughness_range": [0.38, 0.52],
+      "serous_mucosa_clearcoat_ior": 1.345,
+      "citation": "Kratzing (1971) & Glaser et al. (2020), Thermal and structural specialization of the mammalian rhinarium, Scientific Reports 10:3695"
+    },
+    "ear_pinna_sss": {
+      "vascular_scatter_rgb": [0.85, 0.24, 0.07],
+      "dermal_capillary_thickness_mm_range": [1.5, 2.5],
+      "extinction_mm_inv": [0.55, 1.85, 3.2],
+      "citation": "Donner & Jensen (2005), Light Diffusion in Multi-Layered Translucent Materials, ACM SIGGRAPH 24(3):1032-1039"
+    },
+    "natural_image_spectral_law": {
+      "power_law": "P(f) ~ 1 / f^beta",
+      "coat_closeup_beta_range": [2.3, 2.8],
+      "woodland_wildlife_scene_beta_range": [1.8, 2.65],
+      "citations": [
+        "Field (1987), Relations between the statistics of natural images and the response properties of cortical cells, JOSA A 4(12):2379-2394",
+        "Ruderman & Bialek (1994), Statistics of natural images: Scaling in the woods, Physical Review Letters 73(6):814"
+      ]
+    }
+  },
+  "species": {
+    "fox": {
+      "common_name": "Red fox",
+      "scientific_name": "Vulpes vulpes",
+      "family": "Canidae",
+      "body_mass_kg_range": [3.5, 8.5],
+      "shoulder_height_m": 0.40,
+      "head_body_length_m": 0.67,
+      "tail_length_m": 0.43,
+      "ear_length_m": 0.095,
+      "functional_leg_length_m": 0.36,
+      "limb_segment_ratios": {
+        "fore_humerus_radius_manus": [0.34, 0.38, 0.28],
+        "hind_femur_tibia_pes": [0.31, 0.39, 0.30],
+        "posture_grade": "digitigrade"
+      },
+      "froude_speeds_m_s": {
+        "walk_optimal": 0.94,
+        "walk_to_trot": 1.33,
+        "trot_cruising": 2.45,
+        "trot_to_gallop": 2.82,
+        "sprint_max": 13.5
+      },
+      "gait_kinematics": {
+        "walk_duty_factor": 0.64,
+        "trot_duty_factor": 0.46,
+        "walk_stride_hz": 1.16,
+        "trot_stride_hz": 2.03,
+        "direct_register_tracks": true
+      },
+      "coat_microstructure": {
+        "guard_hair_length_mm": [45.0, 75.0],
+        "underfur_length_mm": [22.0, 38.0],
+        "guard_hair_diameter_um": [55.0, 90.0],
+        "underfur_diameter_um": [14.0, 22.0],
+        "medulla_index_ratio": 0.52,
+        "cuticle_tilt_deg": -5.5,
+        "agouti_bands": [
+          {"band": "root", "fraction_range": [0.0, 0.28], "pigment": "slate_eumelanin", "srgb_hex": "#2f2c30"},
+          {"band": "sub_band", "fraction_range": [0.28, 0.48], "pigment": "warm_buff", "srgb_hex": "#d9a46c"},
+          {"band": "shaft", "fraction_range": [0.48, 0.84], "pigment": "russet_pheomelanin", "srgb_hex": "#b85822"},
+          {"band": "tip", "fraction_range": [0.84, 1.0], "pigment": "dark_eumelanin_guard", "srgb_hex": "#211917"}
+        ],
+        "target_spectral_beta": [2.3, 2.75]
+      },
+      "ocular_anatomy": {
+        "corneal_diameter_mm": 13.5,
+        "corneal_ior": 1.376,
+        "pupil_shape": "vertical_slit",
+        "pupil_aspect_bright": 0.28,
+        "pupil_aspect_dark": 0.88,
+        "iris_color_hex": "#b57f34",
+        "tapetum_lucidum": {
+          "present": true,
+          "type": "tapetum_cellulosum",
+          "hue_rgb": [0.92, 0.78, 0.24],
+          "peak_wavelength_nm": 565
+        }
+      },
+      "rhinarium": {
+        "width_mm": 18.0,
+        "polygon_cell_mm": 0.55,
+        "wet_roughness": 0.14,
+        "groove_roughness": 0.42,
+        "base_color_hex": "#161214"
+      },
+      "ear_pinna": {
+        "thickness_mm": 1.7,
+        "sss_strength": 0.62,
+        "sss_tint_rgb": [0.88, 0.28, 0.08]
+      },
+      "citations": [
+        "Lariviere & Pasitschniak-Arts (1996), Vulpes vulpes, Mammalian Species 537:1-11",
+        "Banks et al. (2015), Science Advances 1(7):e1500391"
+      ]
+    },
+    "dog": {
+      "common_name": "Shepherd dog",
+      "scientific_name": "Canis lupus familiaris",
+      "family": "Canidae",
+      "body_mass_kg_range": [24.0, 40.0],
+      "shoulder_height_m": 0.62,
+      "head_body_length_m": 1.05,
+      "tail_length_m": 0.48,
+      "ear_length_m": 0.125,
+      "functional_leg_length_m": 0.56,
+      "limb_segment_ratios": {
+        "fore_humerus_radius_manus": [0.35, 0.37, 0.28],
+        "hind_femur_tibia_pes": [0.32, 0.38, 0.30],
+        "posture_grade": "digitigrade"
+      },
+      "froude_speeds_m_s": {
+        "walk_optimal": 1.17,
+        "walk_to_trot": 1.66,
+        "trot_cruising": 3.10,
+        "trot_to_gallop": 3.51,
+        "sprint_max": 14.2
+      },
+      "gait_kinematics": {
+        "walk_duty_factor": 0.65,
+        "trot_duty_factor": 0.47,
+        "walk_stride_hz": 1.00,
+        "trot_stride_hz": 1.63,
+        "direct_register_tracks": false
+      },
+      "coat_microstructure": {
+        "guard_hair_length_mm": [35.0, 65.0],
+        "underfur_length_mm": [18.0, 30.0],
+        "guard_hair_diameter_um": [70.0, 120.0],
+        "underfur_diameter_um": [18.0, 28.0],
+        "medulla_index_ratio": 0.44,
+        "cuticle_tilt_deg": -5.0,
+        "agouti_bands": [
+          {"band": "root", "fraction_range": [0.0, 0.25], "pigment": "ash_buff", "srgb_hex": "#6a5948"},
+          {"band": "sub_band", "fraction_range": [0.25, 0.55], "pigment": "ochre_tan", "srgb_hex": "#c88a45"},
+          {"band": "shaft", "fraction_range": [0.55, 0.80], "pigment": "umber_saddle", "srgb_hex": "#523824"},
+          {"band": "tip", "fraction_range": [0.80, 1.0], "pigment": "black_eumelanin", "srgb_hex": "#1a1716"}
+        ],
+        "target_spectral_beta": [2.35, 2.75]
+      },
+      "ocular_anatomy": {
+        "corneal_diameter_mm": 16.8,
+        "corneal_ior": 1.376,
+        "pupil_shape": "round",
+        "pupil_aspect_bright": 0.96,
+        "pupil_aspect_dark": 1.0,
+        "iris_color_hex": "#78512c",
+        "tapetum_lucidum": {
+          "present": true,
+          "type": "tapetum_cellulosum",
+          "hue_rgb": [0.58, 0.86, 0.42],
+          "peak_wavelength_nm": 545
+        }
+      },
+      "rhinarium": {
+        "width_mm": 34.0,
+        "polygon_cell_mm": 0.95,
+        "wet_roughness": 0.15,
+        "groove_roughness": 0.44,
+        "base_color_hex": "#181517"
+      },
+      "ear_pinna": {
+        "thickness_mm": 2.4,
+        "sss_strength": 0.42,
+        "sss_tint_rgb": [0.82, 0.24, 0.08]
+      },
+      "citations": [
+        "Jayes & Alexander (1978), Mechanics of locomotion of dogs (Canis familiaris) and sheep, J. Zoology 185:289-308",
+        "Miller's Anatomy of the Dog (4th ed., Evans & de Lahunta, 2013)"
+      ]
+    },
+    "cat": {
+      "common_name": "Domestic cat",
+      "scientific_name": "Felis catus",
+      "family": "Felidae",
+      "body_mass_kg_range": [3.2, 5.5],
+      "shoulder_height_m": 0.25,
+      "head_body_length_m": 0.46,
+      "tail_length_m": 0.28,
+      "ear_length_m": 0.055,
+      "functional_leg_length_m": 0.23,
+      "limb_segment_ratios": {
+        "fore_humerus_radius_manus": [0.36, 0.37, 0.27],
+        "hind_femur_tibia_pes": [0.34, 0.38, 0.28],
+        "posture_grade": "digitigrade"
+      },
+      "froude_speeds_m_s": {
+        "walk_optimal": 0.75,
+        "walk_to_trot": 1.06,
+        "trot_cruising": 1.90,
+        "trot_to_gallop": 2.25,
+        "sprint_max": 13.3
+      },
+      "gait_kinematics": {
+        "walk_duty_factor": 0.66,
+        "trot_duty_factor": 0.48,
+        "walk_stride_hz": 1.13,
+        "trot_stride_hz": 1.94,
+        "direct_register_tracks": true
+      },
+      "coat_microstructure": {
+        "guard_hair_length_mm": [22.0, 38.0],
+        "underfur_length_mm": [14.0, 24.0],
+        "guard_hair_diameter_um": [45.0, 75.0],
+        "underfur_diameter_um": [12.0, 19.0],
+        "medulla_index_ratio": 0.48,
+        "cuticle_tilt_deg": -4.5,
+        "agouti_bands": [
+          {"band": "root", "fraction_range": [0.0, 0.26], "pigment": "cool_ash", "srgb_hex": "#4a4643"},
+          {"band": "sub_band", "fraction_range": [0.26, 0.56], "pigment": "warm_fawn", "srgb_hex": "#c9a476"},
+          {"band": "shaft", "fraction_range": [0.56, 0.82], "pigment": "tabby_ochre", "srgb_hex": "#8c6945"},
+          {"band": "tip", "fraction_range": [0.82, 1.0], "pigment": "eumelanin_ticking", "srgb_hex": "#1e1a18"}
+        ],
+        "target_spectral_beta": [2.4, 2.8]
+      },
+      "ocular_anatomy": {
+        "corneal_diameter_mm": 16.5,
+        "corneal_ior": 1.376,
+        "pupil_shape": "vertical_slit",
+        "pupil_aspect_bright": 0.14,
+        "pupil_aspect_dark": 0.94,
+        "iris_color_hex": "#8a9c51",
+        "tapetum_lucidum": {
+          "present": true,
+          "type": "tapetum_cellulosum",
+          "hue_rgb": [0.76, 0.96, 0.34],
+          "peak_wavelength_nm": 555
+        }
+      },
+      "rhinarium": {
+        "width_mm": 11.5,
+        "polygon_cell_mm": 0.38,
+        "wet_roughness": 0.16,
+        "groove_roughness": 0.40,
+        "base_color_hex": "#7f5452"
+      },
+      "ear_pinna": {
+        "thickness_mm": 1.4,
+        "sss_strength": 0.68,
+        "sss_tint_rgb": [0.90, 0.32, 0.14]
+      },
+      "citations": [
+        "Manter (1938), The dynamics of quadrupedal walking (Felis domestica), J. Exp. Biol. 15:522-540",
+        "Banks et al. (2015), Science Advances 1(7):e1500391"
+      ]
+    },
+    "bear": {
+      "common_name": "Brown bear",
+      "scientific_name": "Ursus arctos",
+      "family": "Ursidae",
+      "body_mass_kg_range": [130.0, 360.0],
+      "shoulder_height_m": 1.05,
+      "head_body_length_m": 1.95,
+      "tail_length_m": 0.12,
+      "ear_length_m": 0.11,
+      "functional_leg_length_m": 0.92,
+      "limb_segment_ratios": {
+        "fore_humerus_radius_manus": [0.39, 0.36, 0.25],
+        "hind_femur_tibia_pes": [0.38, 0.34, 0.28],
+        "posture_grade": "plantigrade"
+      },
+      "froude_speeds_m_s": {
+        "walk_optimal": 1.50,
+        "walk_to_trot": 2.12,
+        "trot_cruising": 3.55,
+        "trot_to_gallop": 4.50,
+        "sprint_max": 13.8
+      },
+      "gait_kinematics": {
+        "walk_duty_factor": 0.70,
+        "trot_duty_factor": 0.52,
+        "walk_stride_hz": 0.765,
+        "trot_stride_hz": 1.36,
+        "direct_register_tracks": false
+      },
+      "coat_microstructure": {
+        "guard_hair_length_mm": [75.0, 125.0],
+        "underfur_length_mm": [38.0, 62.0],
+        "guard_hair_diameter_um": [95.0, 150.0],
+        "underfur_diameter_um": [22.0, 36.0],
+        "medulla_index_ratio": 0.38,
+        "cuticle_tilt_deg": -6.5,
+        "agouti_bands": [
+          {"band": "root", "fraction_range": [0.0, 0.35], "pigment": "dark_umber", "srgb_hex": "#2a1e17"},
+          {"band": "sub_band", "fraction_range": [0.35, 0.65], "pigment": "chestnut_brown", "srgb_hex": "#5c3d28"},
+          {"band": "shaft", "fraction_range": [0.65, 0.88], "pigment": "warm_grizzle", "srgb_hex": "#7f5b3e"},
+          {"band": "tip", "fraction_range": [0.88, 1.0], "pigment": "silvertip_bleached", "srgb_hex": "#b89f82"}
+        ],
+        "target_spectral_beta": [2.25, 2.7]
+      },
+      "ocular_anatomy": {
+        "corneal_diameter_mm": 14.5,
+        "corneal_ior": 1.376,
+        "pupil_shape": "round",
+        "pupil_aspect_bright": 0.98,
+        "pupil_aspect_dark": 1.0,
+        "iris_color_hex": "#623e28",
+        "tapetum_lucidum": {
+          "present": true,
+          "type": "tapetum_cellulosum",
+          "hue_rgb": [0.64, 0.78, 0.28],
+          "peak_wavelength_nm": 558
+        }
+      },
+      "rhinarium": {
+        "width_mm": 64.0,
+        "polygon_cell_mm": 1.30,
+        "wet_roughness": 0.17,
+        "groove_roughness": 0.48,
+        "base_color_hex": "#1d1715"
+      },
+      "ear_pinna": {
+        "thickness_mm": 3.8,
+        "sss_strength": 0.22,
+        "sss_tint_rgb": [0.74, 0.22, 0.08]
+      },
+      "citations": [
+        "Pasitschniak-Arts (1993), Ursus arctos, Mammalian Species 439:1-10",
+        "Shine et al. (2015), Grizzly bear (Ursus arctos) locomotion biomechanics, J. Exp. Biol. 218:3102-3109"
+      ]
+    },
+    "squirrel": {
+      "common_name": "Red squirrel",
+      "scientific_name": "Sciurus vulgaris",
+      "family": "Sciuridae",
+      "body_mass_kg_range": [0.25, 0.38],
+      "shoulder_height_m": 0.095,
+      "head_body_length_m": 0.22,
+      "tail_length_m": 0.18,
+      "ear_length_m": 0.032,
+      "functional_leg_length_m": 0.085,
+      "limb_segment_ratios": {
+        "fore_humerus_radius_manus": [0.33, 0.36, 0.31],
+        "hind_femur_tibia_pes": [0.30, 0.36, 0.34],
+        "posture_grade": "plantigrade_arboreal"
+      },
+      "froude_speeds_m_s": {
+        "walk_optimal": 0.46,
+        "walk_to_trot": 0.65,
+        "trot_cruising": 1.15,
+        "trot_to_gallop": 1.37,
+        "sprint_max": 5.6
+      },
+      "gait_kinematics": {
+        "walk_duty_factor": 0.60,
+        "trot_duty_factor": 0.42,
+        "walk_stride_hz": 1.50,
+        "trot_stride_hz": 2.80,
+        "direct_register_tracks": false
+      },
+      "coat_microstructure": {
+        "guard_hair_length_mm": [14.0, 26.0],
+        "underfur_length_mm": [8.0, 14.0],
+        "guard_hair_diameter_um": [38.0, 60.0],
+        "underfur_diameter_um": [10.0, 16.0],
+        "medulla_index_ratio": 0.56,
+        "cuticle_tilt_deg": -5.2,
+        "agouti_bands": [
+          {"band": "root", "fraction_range": [0.0, 0.30], "pigment": "slate_grey", "srgb_hex": "#3d393a"},
+          {"band": "sub_band", "fraction_range": [0.30, 0.52], "pigment": "buff_gold", "srgb_hex": "#cf9452"},
+          {"band": "shaft", "fraction_range": [0.52, 0.84], "pigment": "chestnut_russet", "srgb_hex": "#9b431f"},
+          {"band": "tip", "fraction_range": [0.84, 1.0], "pigment": "dark_mahogany", "srgb_hex": "#2b1712"}
+        ],
+        "target_spectral_beta": [2.3, 2.75]
+      },
+      "ocular_anatomy": {
+        "corneal_diameter_mm": 8.4,
+        "corneal_ior": 1.376,
+        "pupil_shape": "round",
+        "pupil_aspect_bright": 0.96,
+        "pupil_aspect_dark": 1.0,
+        "iris_color_hex": "#3a291c",
+        "tapetum_lucidum": {
+          "present": false,
+          "type": "none_diurnal_cone_retina",
+          "hue_rgb": [0.0, 0.0, 0.0],
+          "peak_wavelength_nm": 0
+        }
+      },
+      "rhinarium": {
+        "width_mm": 6.5,
+        "polygon_cell_mm": 0.28,
+        "wet_roughness": 0.18,
+        "groove_roughness": 0.42,
+        "base_color_hex": "#4a3330"
+      },
+      "ear_pinna": {
+        "thickness_mm": 1.0,
+        "sss_strength": 0.72,
+        "sss_tint_rgb": [0.90, 0.30, 0.10]
+      },
+      "citations": [
+        "Lurz et al. (2005), Sciurus vulgaris, Mammalian Species 769:1-10",
+        "Schmidt & Fischer (2011), Locomotion of arboreal sciurids, J. Exp. Biol. 214:2544-2559"
+      ]
+    },
+    "otter": {
+      "common_name": "North American river otter",
+      "scientific_name": "Lontra canadensis",
+      "family": "Mustelidae",
+      "body_mass_kg_range": [5.0, 14.0],
+      "shoulder_height_m": 0.27,
+      "head_body_length_m": 0.72,
+      "tail_length_m": 0.42,
+      "ear_length_m": 0.024,
+      "functional_leg_length_m": 0.22,
+      "limb_segment_ratios": {
+        "fore_humerus_radius_manus": [0.36, 0.32, 0.32],
+        "hind_femur_tibia_pes": [0.31, 0.34, 0.35],
+        "posture_grade": "semi_plantigrade_webbed"
+      },
+      "froude_speeds_m_s": {
+        "walk_optimal": 0.73,
+        "walk_to_trot": 1.04,
+        "trot_cruising": 1.85,
+        "trot_to_gallop": 2.20,
+        "sprint_max": 7.5
+      },
+      "gait_kinematics": {
+        "walk_duty_factor": 0.63,
+        "trot_duty_factor": 0.45,
+        "walk_stride_hz": 1.304,
+        "trot_stride_hz": 2.19,
+        "direct_register_tracks": false
+      },
+      "coat_microstructure": {
+        "guard_hair_length_mm": [18.0, 26.0],
+        "underfur_length_mm": [10.0, 15.0],
+        "guard_hair_diameter_um": [50.0, 85.0],
+        "underfur_diameter_um": [8.0, 13.0],
+        "underfur_density_per_cm2": 58000,
+        "medulla_index_ratio": 0.26,
+        "cuticle_tilt_deg": -4.2,
+        "agouti_bands": [
+          {"band": "root", "fraction_range": [0.0, 0.35], "pigment": "pale_insulating_underfur", "srgb_hex": "#7f7468"},
+          {"band": "sub_band", "fraction_range": [0.35, 0.62], "pigment": "cocoa_brown", "srgb_hex": "#4f3a2c"},
+          {"band": "shaft", "fraction_range": [0.62, 0.88], "pigment": "glossy_chestnut", "srgb_hex": "#3a281e"},
+          {"band": "tip", "fraction_range": [0.88, 1.0], "pigment": "hydrophobic_dark_guard", "srgb_hex": "#211712"}
+        ],
+        "target_spectral_beta": [2.45, 2.8]
+      },
+      "ocular_anatomy": {
+        "corneal_diameter_mm": 10.2,
+        "corneal_ior": 1.376,
+        "pupil_shape": "round",
+        "pupil_aspect_bright": 0.96,
+        "pupil_aspect_dark": 1.0,
+        "iris_color_hex": "#4b3529",
+        "tapetum_lucidum": {
+          "present": true,
+          "type": "tapetum_cellulosum",
+          "hue_rgb": [0.62, 0.84, 0.40],
+          "peak_wavelength_nm": 548
+        }
+      },
+      "rhinarium": {
+        "width_mm": 22.0,
+        "polygon_cell_mm": 0.60,
+        "wet_roughness": 0.12,
+        "groove_roughness": 0.36,
+        "base_color_hex": "#181517"
+      },
+      "ear_pinna": {
+        "thickness_mm": 2.2,
+        "sss_strength": 0.28,
+        "sss_tint_rgb": [0.76, 0.24, 0.10]
+      },
+      "citations": [
+        "Lariviere & Walton (1998), Lontra canadensis, Mammalian Species 587:1-8",
+        "Weisel et al. (2005), The structure of otter hair and its waterproofing properties, Canadian J. Zoology 83:649-655"
+      ]
+    },
+    "capybara": {
+      "common_name": "Capybara",
+      "scientific_name": "Hydrochoerus hydrochaeris",
+      "family": "Caviidae",
+      "body_mass_kg_range": [35.0, 66.0],
+      "shoulder_height_m": 0.56,
+      "head_body_length_m": 1.18,
+      "tail_length_m": 0.02,
+      "ear_length_m": 0.068,
+      "functional_leg_length_m": 0.48,
+      "limb_segment_ratios": {
+        "fore_humerus_radius_manus": [0.37, 0.35, 0.28],
+        "hind_femur_tibia_pes": [0.35, 0.36, 0.29],
+        "posture_grade": "semi_digitigrade_hooflike_nails"
+      },
+      "froude_speeds_m_s": {
+        "walk_optimal": 1.08,
+        "walk_to_trot": 1.53,
+        "trot_cruising": 2.60,
+        "trot_to_gallop": 3.25,
+        "sprint_max": 9.7
+      },
+      "gait_kinematics": {
+        "walk_duty_factor": 0.68,
+        "trot_duty_factor": 0.50,
+        "walk_stride_hz": 0.93,
+        "trot_stride_hz": 1.48,
+        "direct_register_tracks": false
+      },
+      "coat_microstructure": {
+        "guard_hair_length_mm": [45.0, 95.0],
+        "underfur_length_mm": [0.0, 0.0],
+        "guard_hair_diameter_um": [120.0, 195.0],
+        "underfur_diameter_um": [0.0, 0.0],
+        "medulla_index_ratio": 0.30,
+        "cuticle_tilt_deg": -6.8,
+        "agouti_bands": [
+          {"band": "root", "fraction_range": [0.0, 0.30], "pigment": "ash_ochre", "srgb_hex": "#5f4d3a"},
+          {"band": "sub_band", "fraction_range": [0.30, 0.62], "pigment": "coarse_bristle_tan", "srgb_hex": "#8c6b48"},
+          {"band": "shaft", "fraction_range": [0.62, 0.86], "pigment": "reddish_brown", "srgb_hex": "#754c30"},
+          {"band": "tip", "fraction_range": [0.86, 1.0], "pigment": "dark_bristle_tip", "srgb_hex": "#30231a"}
+        ],
+        "target_spectral_beta": [2.3, 2.75]
+      },
+      "ocular_anatomy": {
+        "corneal_diameter_mm": 15.2,
+        "corneal_ior": 1.376,
+        "pupil_shape": "round",
+        "pupil_aspect_bright": 0.94,
+        "pupil_aspect_dark": 1.0,
+        "iris_color_hex": "#613e2d",
+        "tapetum_lucidum": {
+          "present": false,
+          "type": "none_diurnal_crepuscular_rodent",
+          "hue_rgb": [0.0, 0.0, 0.0],
+          "peak_wavelength_nm": 0
+        }
+      },
+      "rhinarium": {
+        "width_mm": 42.0,
+        "polygon_cell_mm": 1.15,
+        "wet_roughness": 0.18,
+        "groove_roughness": 0.46,
+        "base_color_hex": "#2b211e"
+      },
+      "ear_pinna": {
+        "thickness_mm": 2.5,
+        "sss_strength": 0.36,
+        "sss_tint_rgb": [0.78, 0.25, 0.11]
+      },
+      "citations": [
+        "Mones & Ojasti (1986), Hydrochoerus hydrochaeris, Mammalian Species 264:1-7",
+        "Moreira et al. (2013), Capybara: Biology, Use and Conservation of an Exceptional Neotropical Species, Springer"
+      ]
+    }
+  }
+}
